@@ -2,6 +2,8 @@
 
 This Go command inventories the UFU container in the Sony ILCE-6000 Windows updater or in a standalone DAT. It opens a local file for reading and prints JSON. Use the full-file and UFU SHA-256 values to identify and compare artifacts. The command treats FDAT as opaque.
 
+See [HDMI and recording](docs/hdmi-video.md) for the offline behavior model and plaintext ARM ELF inventory command.
+
 ## Build and test on Windows
 
 Run these commands from this directory in PowerShell with Go 1.25 or newer.

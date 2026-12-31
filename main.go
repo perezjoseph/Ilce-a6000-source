@@ -6,14 +6,18 @@ import (
 	"fmt"
 	"io"
 	"os"
+
+	"a6000-inspect/avelf"
 )
 
 func run(args []string, output io.Writer) error {
-	if len(args) != 1 {
-		return errors.New("usage: a6000-inspect <Sony updater.exe or firmware.dat>")
+	elfMode := len(args) == 2 && args[0] == "av-elf"
+	if !elfMode && len(args) != 1 {
+		return errors.New("usage: a6000-inspect <Sony updater.exe or firmware.dat>\n       a6000-inspect av-elf <plaintext ARM ELF>")
 	}
 
-	file, err := os.Open(args[0])
+	path := args[len(args)-1]
+	file, err := os.Open(path)
 	if err != nil {
 		return err
 	}
@@ -24,10 +28,15 @@ func run(args []string, output io.Writer) error {
 		return err
 	}
 	if !info.Mode().IsRegular() {
-		return fmt.Errorf("%q is not a regular file", args[0])
+		return fmt.Errorf("%q is not a regular file", path)
 	}
 
-	result, err := inspect(file, info.Size())
+	var result any
+	if elfMode {
+		result, err = avelf.Inspect(file, info.Size())
+	} else {
+		result, err = inspect(file, info.Size())
+	}
 	if err != nil {
 		return err
 	}
