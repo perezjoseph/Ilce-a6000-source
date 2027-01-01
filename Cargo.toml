@@ -1,0 +1,21 @@
+[package]
+name = "a6000-inspect"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anyhow = "1"
+elf = { version = "0.8", default-features = false }
+memchr = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[dev-dependencies]
+base64 = "0.22"
+
+[[test]]
+name = "tpzl-encoder-check"
+path = "tests/tpzl_encoder_check.rs"
+harness = false

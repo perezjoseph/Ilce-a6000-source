@@ -1,0 +1,933 @@
+{
+  "Harness": {
+    "elf_type": "ET_EXEC",
+    "sha256": "b8434ce780a53b6c7694a62d7a9507b3ed28336f08a5e6479c051525e7d88862",
+    "dynamic_symbols": "present",
+    "scenario_run": [],
+    "osal_imports": [
+      "osal_free_msg",
+      "osal_snd_msg",
+      "osal_snd_sync_direct",
+      "osal_valloc_msg_wait"
+    ]
+  },
+  "Partitions": [
+    {
+      "Device": "nflasha1",
+      "Start": 262144,
+      "Size": 6291456,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha2",
+      "Start": 6553600,
+      "Size": 13631488,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha3",
+      "Start": 20185088,
+      "Size": 31457280,
+      "Type": 3,
+      "Flags": 4294967295,
+      "ImageBytes": 11489040,
+      "Signature": "TPZL"
+    },
+    {
+      "Device": "nflasha4",
+      "Start": 51642368,
+      "Size": 10485760,
+      "Type": 0,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha5",
+      "Start": 62128128,
+      "Size": 62914560,
+      "Type": 2,
+      "Flags": 4294967295,
+      "ImageBytes": 42293120,
+      "Signature": "WBI1"
+    },
+    {
+      "Device": "nflasha6",
+      "Start": 125042688,
+      "Size": 5242880,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha7",
+      "Start": 130285568,
+      "Size": 4194304,
+      "Type": 3,
+      "Flags": 4294967295,
+      "ImageBytes": 3324495,
+      "Signature": "TPZL"
+    },
+    {
+      "Device": "nflasha8",
+      "Start": 134479872,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha9",
+      "Start": 134479872,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha10",
+      "Start": 134479872,
+      "Size": 5242880,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha11",
+      "Start": 139722752,
+      "Size": 6291456,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha12",
+      "Start": 146014208,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha13",
+      "Start": 146014208,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha14",
+      "Start": 146014208,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha15",
+      "Start": 146014208,
+      "Size": 104857600,
+      "Type": 3,
+      "Flags": 4294967295,
+      "ImageBytes": 84042977,
+      "Signature": "TPZL"
+    },
+    {
+      "Device": "nflasha16",
+      "Start": 250871808,
+      "Size": 86769664,
+      "Type": 3,
+      "Flags": 4294967295,
+      "ImageBytes": 59013103,
+      "Signature": "TPZL"
+    },
+    {
+      "Device": "nflasha17",
+      "Start": 337641472,
+      "Size": 104595456,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha18",
+      "Start": 442236928,
+      "Size": 20971520,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha19",
+      "Start": 463208448,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha20",
+      "Start": 463208448,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha21",
+      "Start": 463208448,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha22",
+      "Start": 463208448,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha23",
+      "Start": 463208448,
+      "Size": 1048576,
+      "Type": 1,
+      "Flags": 4294967295,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha24",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha25",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha26",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha27",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha28",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha29",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    },
+    {
+      "Device": "nflasha30",
+      "Start": 464257024,
+      "Size": 0,
+      "Type": 0,
+      "Flags": 0,
+      "ImageBytes": 0,
+      "Signature": ""
+    }
+  ],
+  "Camera": {
+    "SHA256": "b60c845ccb90c0ff86b7f62f1f3f2ecda714aa20c37805959ebee2b429e56bb9",
+    "DFESHA256": "fc4e314db24a72d584bd8795bd8f1144b003c97c390cb143d09b840b38bf9fcd",
+    "DFEBytes": 65536,
+    "DFEOffsets": [
+      10911488
+    ],
+    "InferredBase": 1129582592,
+    "Vectors": [
+      {
+        "Address": 1129582660,
+        "Offset": 68,
+        "ThumbCall": 1129711176
+      },
+      {
+        "Address": 1129582680,
+        "Offset": 88,
+        "ThumbCall": 1129711660
+      },
+      {
+        "Address": 1129582772,
+        "Offset": 180
+      },
+      {
+        "Address": 1129582696,
+        "Offset": 104,
+        "ThumbCall": 1129711808
+      },
+      {
+        "Address": 1129582712,
+        "Offset": 120,
+        "ThumbCall": 1134799244
+      },
+      {
+        "Address": 1129582728,
+        "Offset": 136,
+        "ThumbCall": 1134799274
+      },
+      {
+        "Address": 1129582744,
+        "Offset": 152
+      },
+      {
+        "Address": 1129582748,
+        "Offset": 156
+      },
+      {
+        "Address": 1129582752,
+        "Offset": 160
+      }
+    ]
+  },
+  "Scenarios": {
+    "AVBB_SCN_L_R_SETTING.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "1919ca17026f541158751334aace9a1865c9d6d8f57a64cb2b54241b2d8ae4f7",
+      "dynamic_symbols": "present",
+      "scenario_run": [],
+      "scenario_run_cxx": [
+        {
+          "address": 1285,
+          "size": 8
+        }
+      ],
+      "osal_imports": []
+    },
+    "AVBB_SCN_L_R_SETTING_PANELEVF.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "1a36646c3e0125e46e0d314a6246ee25ec9ea353a0bfe64e598996d93c247fc5",
+      "dynamic_symbols": "present",
+      "scenario_run": [],
+      "scenario_run_cxx": [
+        {
+          "address": 1293,
+          "size": 8
+        }
+      ],
+      "osal_imports": []
+    },
+    "AVBB_SCN_OPTAXIS_PANELEVF.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "17af814fa057ea6f7edada48cb7dfe8cf71c00850180e1f6c109a1e27fc801ec",
+      "dynamic_symbols": "present",
+      "scenario_run": [],
+      "scenario_run_cxx": [
+        {
+          "address": 1289,
+          "size": 8
+        }
+      ],
+      "osal_imports": []
+    },
+    "AVBB_SCN_START_AUDIO.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "306f1da3f327924058d3fef5aff969e1aa33e717d4a62ab26894015184a28d94",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 4965,
+          "size": 108
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_HDMI.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "ef98b196e18e1ce5f615c68a69c3151bf1c32d4a68bd9cd28f2c9048efeb32c0",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 9597,
+          "size": 420
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_HDMI_INPUT.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "b5e6ec449398fea3c3197aad8eba4a1a18676ad9ef1e58339b94f8a51dc8206f",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 9177,
+          "size": 360
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_HDMI_INPUT_SUB.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "40b80c5c3c536acd4d011cf16c321f0f8744ac9157546eda069dc52be8898c73",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 9193,
+          "size": 664
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_HDMI_SUB.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "2377e1d664e0b79a2148a27c0c8584d473a18922a7cc7071ead01ea9bdeec5cc",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 7133,
+          "size": 424
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_MIC.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "aec7c81e24937122fe790bcfa349ba7626ca98cf95288d73cac2e68da4d6b1c6",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5837,
+          "size": 160
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_MICSENSE.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "c31544ed9cc3f140c8a44509f8a91b28444681c7b346c157095be75721984164",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 4953,
+          "size": 76
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_PANELEVF.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "829766f0fd4603500b7d19fdffe4b9e271e048eabdf83984f08aa416062ee653",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 6821,
+          "size": 248
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_START_VIDEO.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "31f3387d01f6237068070343fd6478e9ba0cd31af67fe9cc0af20b0945c73821",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5101,
+          "size": 144
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_AUDIO.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "cf02a18ff0998664178fc1fc5b7a04081fd9619f436fe00c61a5368ceafa1abe",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5809,
+          "size": 96
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_HDMI.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "16b10da859393bac8f1eb61d7e68a004ce81f9427dbfe369b514260e4d895a0b",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 7169,
+          "size": 140
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_HDMI_INPUT.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "b45d9e7d5110ad18db5864761411d7399b653b377a18ce207519a68491e3af35",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 10717,
+          "size": 528
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_MIC.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "5934793b699ea17498e8bd8860c902752375d39c663fc38981d8f7b0f36af870",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5801,
+          "size": 100
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_MICSENSE.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "79b44f76afad2e72a672b9ce51264f6bc0470a718141c575ad5065b52583722b",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 4949,
+          "size": 76
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_PANELEVF.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "85ce42725144316b4efcd02f5da23f605dbb5c8075ed560d386d2771b06c7695",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5401,
+          "size": 168
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "AVBB_SCN_STOP_VIDEO.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "425b221ecb7236e0b55fb3671c7e6bcfd238f228c75596ea4acc90ef8c8c9e46",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5061,
+          "size": 108
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_EE_SETUP_START_STOP.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "b4c4d98f73ca7123566c00d8cb81e034c68158f605f8914270f835439e751d82",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 8213,
+          "size": 1420
+        }
+      ],
+      "osal_imports": [
+        "osal_dynamic_id",
+        "osal_free_msg",
+        "osal_rcv_msg_tmo",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_EE_SET_PRM.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "8a624a127cffb0b4cef7f6dfdfb7d66daa36a794543e1410e5ee79419faf3f4d",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 3881,
+          "size": 216
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_EE_START_STOP.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "144dd5a3bd9f2c7b8ff6e59571b42f18577b373b9adafbfa70d2b73962672583",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 9465,
+          "size": 2652
+        }
+      ],
+      "osal_imports": [
+        "osal_dynamic_id",
+        "osal_free_msg",
+        "osal_rcv_msg_tmo",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_EXTERNAL_RAW_RECORD.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "978b4d0b2bd0fe57a310bb3749a6a16ea5e791442825655508d6e5ffdf370dc5",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 2725,
+          "size": 212
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_rcv_msg_tmo",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_FACE_REC_DATA.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "fde6419bc508050b7bf1f05f833b12ec25448efe2d916e8866820697ee23a7a4",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 2681,
+          "size": 208
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_MOVIE_REC_START.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "c0cb04f1f6747c95146e150472eef610b14aaf32091fcdd08d56f7a1cf0c0f49",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 2161,
+          "size": 952
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_rcv_msg_tmo",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_SET_ZOOM_DRV.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "9bb7c0281b156496190c693b4e32ee7efb43c9b06d62e4104554bcbcd538a319",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 2081,
+          "size": 380
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "CAMERA_SCN_VIDEOLIGHT_SW.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "dc2d48723919ee11dbbf4eda207617bc90bef2498db60439dd7106f2624e11f7",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 2081,
+          "size": 476
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "MPR_SCN_EXEC_FACTORY_MODE.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "fe80b212ed2bc4c67cf71a3ebe29937354efe8869dcc15c4fad01471fa171723",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 1929,
+          "size": 120
+        }
+      ],
+      "osal_imports": []
+    },
+    "MPR_SCN_EXEC_WIFI_TEST.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "e85313cd32d35ffc52a9af3f9bc72a936e32569407ed80dad3b232600d2b8805",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 1653,
+          "size": 108
+        }
+      ],
+      "osal_imports": []
+    },
+    "MPR_SCN_FLASH_BACKUP_INIT.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "1d86410935b9ca8fbfe3ffe835215985993581c46e999b0dd9ced97bb3e60bd0",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 1645,
+          "size": 200
+        }
+      ],
+      "osal_imports": []
+    },
+    "MPR_SCN_FORMAT.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "8f9d618b2f5d3780d6f38dd998b96a9dc0a365294e891d966fd7d2484d8c75ae",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5729,
+          "size": 3500
+        }
+      ],
+      "osal_imports": [
+        "osal_free_msg",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "MPR_SCN_GET_CONTENT_COUNT.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "9fe6c8a630a9bb8eefdbc65f11cea25ec3009baa2e09236163ac7cfe883998dd",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 6657,
+          "size": 756
+        }
+      ],
+      "osal_imports": [
+        "osal_dynamic_id",
+        "osal_free_msg",
+        "osal_snd_sync_msg",
+        "osal_valloc_msg_wait"
+      ]
+    },
+    "MPR_SCN_GET_TOTAL_LOG.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "dd2eaeba00bbb9a773e74bfe563637ae592ef91c866e663e4c7dbd7c0fe68fd8",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 5893,
+          "size": 10352
+        }
+      ],
+      "osal_imports": []
+    },
+    "MPR_SCN_INSTALL_MAP_DEMOMOVIE.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "97d206e073dcffa3ec2bed6db95df2b7d97cacb15e818fdf6635ab3b6ce0297f",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 29365,
+          "size": 56
+        }
+      ],
+      "osal_imports": [
+        "osal_dynamic_id",
+        "osal_free_msg",
+        "osal_reg_sync_msg_queue_cb",
+        "osal_sig_sem",
+        "osal_snd_msg",
+        "osal_snd_sync_direct",
+        "osal_snd_sync_msg",
+        "osal_unreg_msg_queue_cb",
+        "osal_valloc_msg_wait",
+        "osal_wai_sem_tmo"
+      ]
+    },
+    "MPR_SCN_SET_FACTORY_MODE.so": {
+      "elf_type": "ET_DYN",
+      "sha256": "a0d60bcda8e96015550667854e2c74bec80ab378eb5df71690f2cf28169d8402",
+      "dynamic_symbols": "present",
+      "scenario_run": [
+        {
+          "address": 1717,
+          "size": 120
+        }
+      ],
+      "osal_imports": []
+    }
+  }
+}

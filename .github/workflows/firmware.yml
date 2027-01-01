@@ -1,0 +1,149 @@
+name: ILCE-6000 firmware
+
+on:
+  push:
+    paths-ignore: ['**.md', 'docs/**']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**']
+  workflow_dispatch:
+    inputs:
+      fixture_source:
+        description: 'Candidate HTTPS URL or release asset ID (supply with digest)'
+        type: string
+      fixture_sha256:
+        description: 'Candidate tar.gz SHA-256 (supply with source)'
+        type: string
+  workflow_call:
+    inputs:
+      fixture_source:
+        description: 'HTTPS URL, release asset ID, or artifact:NAME from an earlier job in this run'
+        required: true
+        type: string
+      fixture_sha256:
+        description: 'SHA-256 of the candidate tar.gz'
+        required: true
+        type: string
+
+permissions: {}
+concurrency:
+  group: firmware-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}-${{ inputs.fixture_sha256 }}
+  cancel-in-progress: true
+
+jobs:
+  runner-tests:
+    name: Rust inspector and runner tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - run: cargo test --locked
+      - run: python3 tests/test_tpzl_encode.py
+      - run: cargo test --locked --manifest-path ci/firmware-test/Cargo.toml
+
+  firmware:
+    name: Boot and test the camera firmware
+    needs: runner-tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_MANIFEST: ci/firmware-test/Cargo.toml
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Select candidate build artifact
+        id: artifact
+        if: startsWith(inputs.fixture_source, 'artifact:')
+        env:
+          SOURCE: ${{ inputs.fixture_source }}
+          DIGEST: ${{ inputs.fixture_sha256 }}
+        run: |
+          name=${SOURCE#artifact:}
+          if [[ ! "$name" =~ ^[A-Za-z0-9._-]+$ || ! "$DIGEST" =~ ^[[:xdigit:]]{64}$ ]]; then
+            echo 'Supply artifact:NAME with its expected fixture SHA-256.'
+            exit 1
+          fi
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Download the preceding job's candidate
+        if: steps.artifact.outputs.name != ''
+        uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53 # v6.0.0
+        with:
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/candidate-artifact
+
+      - name: Fetch and validate this firmware
+        env:
+          SOURCE_OVERRIDE: ${{ inputs.fixture_source }}
+          DIGEST_OVERRIDE: ${{ inputs.fixture_sha256 }}
+          DEFAULT_FIXTURE_URL: ${{ vars.ILCE6000_FIXTURE_URL }}
+          DEFAULT_ASSET_ID: ${{ vars.ILCE6000_FIXTURE_ASSET_ID }}
+          DEFAULT_FIXTURE_SHA256: ${{ vars.ILCE6000_FIXTURE_SHA256 }}
+          PRIVATE_FIXTURE_URL: ${{ github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && secrets.ILCE6000_FIXTURE_URL || '' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash ci/fetch-fixture.sh "$RUNNER_TEMP/fixture"
+          cargo run --locked --manifest-path "$CARGO_MANIFEST" -- --fixture "$RUNNER_TEMP/fixture" --check-only
+
+      - name: Restore the camera emulator
+        id: qemu
+        uses: actions/cache/restore@cdf6c1fa76f9f475f3d7449005a359c84ca0f306 # v5.0.3
+        with:
+          path: .gocache/a6000-system/bin/qemu-system-arm
+          key: qemu-ubuntu24-${{ runner.arch }}-${{ hashFiles('build/build-camera-qemu.sh') }}
+
+      - name: Install emulator runtime libraries
+        if: steps.qemu.outputs.cache-hit == 'true'
+        run: |
+          if ldd .gocache/a6000-system/bin/qemu-system-arm | grep -F 'not found'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends libfdt1 libpixman-1-0 libglib2.0-0t64 zlib1g
+          fi
+
+      - name: Build the pinned Sony QEMU machine
+        if: steps.qemu.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ninja-build pkg-config python3-venv libglib2.0-dev libpixman-1-dev zlib1g-dev libfdt-dev
+          bash build/build-camera-qemu.sh
+          strip --strip-unneeded .gocache/a6000-system/bin/qemu-system-arm
+
+      - name: Save the compiled emulator
+        if: steps.qemu.outputs.cache-hit != 'true'
+        uses: actions/cache/save@cdf6c1fa76f9f475f3d7449005a359c84ca0f306 # v5.0.3
+        with:
+          path: .gocache/a6000-system/bin/qemu-system-arm
+          key: ${{ steps.qemu.outputs.cache-primary-key }}
+
+      - name: Boot and exercise the firmware
+        id: camera
+        timeout-minutes: 8
+        run: |
+          start=$SECONDS
+          cargo run --locked --manifest-path "$CARGO_MANIFEST" -- \
+            --qemu "$PWD/.gocache/a6000-system/bin/qemu-system-arm" \
+            --fixture "$RUNNER_TEMP/fixture" --output "$RUNNER_TEMP/camera-results" --timeout 360
+          printf 'Camera boot and control tests passed in **%s seconds**.\n' "$((SECONDS - start))" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save camera diagnostics
+        if: ${{ !cancelled() && (steps.camera.outcome == 'success' || steps.camera.outcome == 'failure') }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: camera-results
+          path: |
+            ${{ runner.temp }}/camera-results/qemu.log
+            ${{ runner.temp }}/camera-results/last-lcd.ppm
+            ${{ runner.temp }}/camera-results/shooting.ppm
+            ${{ runner.temp }}/camera-results/menu-24m.ppm
+            ${{ runner.temp }}/camera-results/image-size.ppm
+            ${{ runner.temp }}/camera-results/menu-12m.ppm
+          if-no-files-found: ignore
+          retention-days: 5
