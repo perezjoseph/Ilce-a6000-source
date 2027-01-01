@@ -1,0 +1,1286 @@
+{
+  "schema_version": 1,
+  "format": "typed_arm_elf32_ndef",
+  "header": {
+    "type": "DYN",
+    "machine": "ARM",
+    "osabi": "SYSV",
+    "abi_version": 0,
+    "eabi_version": 5,
+    "entry": 0,
+    "program_headers_offset": 52,
+    "section_headers_offset": {
+      "align": [
+        {
+          "section": ".shstrtab",
+          "field": "file_end"
+        },
+        4
+      ]
+    },
+    "section_name_table": ".shstrtab"
+  },
+  "program_headers": [
+    {
+      "type": "PHDR",
+      "offset": 52,
+      "address": 52,
+      "physical_address": 52,
+      "file_size": 192,
+      "memory_size": 192,
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    },
+    {
+      "type": "LOAD",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "flags": [
+        "R",
+        "X"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "LOAD",
+      "offset": {
+        "section": ".init_array",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "file_size": {
+        "subtract": [
+          {
+            "section": ".got",
+            "field": "file_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "offset"
+          }
+        ]
+      },
+      "memory_size": {
+        "subtract": [
+          {
+            "section": ".bss",
+            "field": "memory_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "address"
+          }
+        ]
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "DYNAMIC",
+      "offset": {
+        "section": ".dynamic",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4
+    },
+    {
+      "type": "GNU_STACK",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": 0,
+      "memory_size": 0,
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 0
+    },
+    {
+      "type": "ARM_EXIDX",
+      "offset": {
+        "section": ".ARM.exidx",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    }
+  ],
+  "sections": [
+    {
+      "name": "",
+      "type": "NULL",
+      "flags": [],
+      "offset": 0,
+      "address": 0,
+      "size": 0,
+      "link": null,
+      "info": 0,
+      "align": 0,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".hash",
+      "type": "HASH",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 244,
+      "address": 244,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": 0,
+      "align": 4,
+      "entry_size": 4,
+      "source": {
+        "kind": "sysv_hash"
+      }
+    },
+    {
+      "name": ".dynsym",
+      "type": "DYNSYM",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 404,
+      "address": 404,
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 16,
+      "source": {
+        "kind": "symbols"
+      }
+    },
+    {
+      "name": ".dynstr",
+      "type": "STRTAB",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 740,
+      "address": 740,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "dynamic_strings"
+      }
+    },
+    {
+      "name": ".rel.plt",
+      "type": "REL",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 1120,
+      "address": 1120,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": ".dynsym",
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "relocations"
+      }
+    },
+    {
+      "name": ".rel.dyn",
+      "type": "REL",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 1128,
+      "address": 1128,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": ".dynsym",
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "relocations"
+      }
+    },
+    {
+      "name": ".plt",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "offset": 1144,
+      "address": 1144,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "ndef_plt_start"
+        },
+        "end": {
+          "label": "ndef_finalizer"
+        }
+      }
+    },
+    {
+      "name": ".text",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "offset": 1176,
+      "address": 1176,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "ndef_finalizer"
+        },
+        "end": {
+          "label": "ndef_code_end"
+        }
+      }
+    },
+    {
+      "name": ".rodata",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 2504,
+      "address": 2504,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".ARM.exidx",
+      "type": "ARM_EXIDX",
+      "flags": [
+        "ALLOC"
+      ],
+      "offset": 2512,
+      "address": 2512,
+      "size": "generated",
+      "link": ".text",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "unwind"
+      }
+    },
+    {
+      "name": ".init_array",
+      "type": "INIT_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "offset": 4096,
+      "address": 4096,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".fini_array",
+      "type": "FINI_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "offset": 4104,
+      "address": 4104,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".dynamic",
+      "type": "DYNAMIC",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "offset": 4116,
+      "address": 4116,
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "dynamic"
+      }
+    },
+    {
+      "name": ".got",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "offset": 4332,
+      "address": 4332,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".bss",
+      "type": "NOBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "offset": 4352,
+      "address": 4352,
+      "size": 16,
+      "link": null,
+      "info": 0,
+      "align": 16,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".note.gnu.gold-version",
+      "type": "NOTE",
+      "flags": [],
+      "offset": 4352,
+      "address": 0,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "note"
+      }
+    },
+    {
+      "name": ".ARM.attributes",
+      "type": "ARM_ATTRIBUTES",
+      "flags": [],
+      "offset": 4376,
+      "address": 0,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "attributes"
+      }
+    },
+    {
+      "name": ".shstrtab",
+      "type": "STRTAB",
+      "flags": [],
+      "offset": 4424,
+      "address": 0,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "section_strings"
+      }
+    }
+  ],
+  "symbols": [
+    {
+      "name": "phFriNfc_NdefRecord_GetLength",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "ndef_get_length",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "ndef_generate"
+          },
+          {
+            "label": "ndef_get_length"
+          }
+        ]
+      }
+    },
+    {
+      "name": "__aeabi_unwind_cpp_pr0",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "phFriNfc_NdefRecord_Generate",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "ndef_generate",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "ndef_extract"
+          },
+          {
+            "label": "ndef_generate"
+          }
+        ]
+      }
+    },
+    {
+      "name": "phFriNfc_NdefRecord_Parse",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "ndef_parse",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "ndef_get_records"
+          },
+          {
+            "label": "ndef_parse"
+          }
+        ]
+      }
+    },
+    {
+      "name": "phFriNfc_NdefRecord_GetRecords",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "ndef_get_records",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "subtract": [
+              {
+                "label": "ndef_code_end"
+              },
+              {
+                "label": "ndef_get_records"
+              }
+            ]
+          },
+          2
+        ]
+      }
+    },
+    {
+      "name": "__cxa_finalize",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__dso_handle",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".bss",
+      "value": {
+        "section": ".bss",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__INIT_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".init_array",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__FINI_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".fini_array",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__data_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_edata",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_stack",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": 524288,
+      "size": 0
+    }
+  ],
+  "dynamic_strings": {
+    "needed": [
+      "liblog.so",
+      "libcutils.so",
+      "libc.so",
+      "libstdc++.so",
+      "libm.so"
+    ],
+    "soname": "libnfc_ndef.so"
+  },
+  "section_strings": {
+    "order": [
+      ".rodata",
+      ".shstrtab",
+      ".dynamic",
+      ".hash",
+      ".dynsym",
+      ".note.gnu.gold-version",
+      ".rel.dyn",
+      ".dynstr",
+      ".ARM.attributes",
+      ".bss",
+      ".rel.plt",
+      ".got",
+      ".text",
+      ".ARM.exidx",
+      ".fini_array",
+      ".init_array"
+    ],
+    "shared": {
+      ".plt": ".rel.plt"
+    }
+  },
+  "sysv_hash": {
+    "buckets": 17,
+    "insertion": "prepend"
+  },
+  "relocations": {
+    ".rel.plt": [
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            12
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "__cxa_finalize"
+      }
+    ],
+    ".rel.dyn": [
+      {
+        "offset": {
+          "label": "ndef_finalizer_literal"
+        },
+        "type": "RELATIVE",
+        "symbol": null
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".fini_array",
+              "field": "address"
+            },
+            4
+          ]
+        },
+        "type": "RELATIVE",
+        "symbol": null
+      }
+    ]
+  },
+  "dynamic": [
+    {
+      "tag": "PLTGOT",
+      "value": {
+        "section": ".got",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "PLTRELSZ",
+      "value": {
+        "section": ".rel.plt",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "JMPREL",
+      "value": {
+        "section": ".rel.plt",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "PLTREL",
+      "value": {
+        "dynamic_tag": "REL"
+      }
+    },
+    {
+      "tag": "REL",
+      "value": {
+        "section": ".rel.dyn",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "RELSZ",
+      "value": {
+        "section": ".rel.dyn",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "RELENT",
+      "value": {
+        "section": ".rel.dyn",
+        "field": "entry_size"
+      }
+    },
+    {
+      "tag": "RELCOUNT",
+      "value": 2
+    },
+    {
+      "tag": "SYMTAB",
+      "value": {
+        "section": ".dynsym",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "SYMENT",
+      "value": {
+        "section": ".dynsym",
+        "field": "entry_size"
+      }
+    },
+    {
+      "tag": "STRTAB",
+      "value": {
+        "section": ".dynstr",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "STRSZ",
+      "value": {
+        "section": ".dynstr",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "HASH",
+      "value": {
+        "section": ".hash",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "liblog.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libcutils.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libc.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libstdc++.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libm.so"
+      }
+    },
+    {
+      "tag": "SONAME",
+      "value": {
+        "dynamic_string": "libnfc_ndef.so"
+      }
+    },
+    {
+      "tag": "INIT_ARRAY",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "INIT_ARRAYSZ",
+      "value": {
+        "section": ".init_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "FINI_ARRAY",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "FINI_ARRAYSZ",
+      "value": {
+        "section": ".fini_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "TEXTREL",
+      "value": 0
+    },
+    {
+      "tag": "SYMBOLIC",
+      "value": 0
+    },
+    {
+      "tag": "FLAGS",
+      "value": {
+        "dynamic_flags": [
+          "TEXTREL",
+          "SYMBOLIC"
+        ]
+      }
+    },
+    {
+      "tag": "NULL",
+      "value": 0
+    }
+  ],
+  "unwind": [
+    {
+      "start": {
+        "label": "ndef_code_end"
+      },
+      "rule": {
+        "kind": "cantunwind"
+      }
+    },
+    {
+      "start": {
+        "label": "ndef_get_length"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "ndef_generate"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 8,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "ndef_extract"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 7,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "ndef_parse"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 32
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 6,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "ndef_get_records"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 60
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          }
+        ]
+      }
+    }
+  ],
+  "note": {
+    "owner": "GNU",
+    "description": "gold 1.9",
+    "type": 4
+  },
+  "attributes": {
+    "vendor": "aeabi",
+    "scope": "file",
+    "records": [
+      {
+        "tag": "CPU_name",
+        "value": "ARM v7"
+      },
+      {
+        "tag": "CPU_arch",
+        "value": 10
+      },
+      {
+        "tag": "CPU_arch_profile",
+        "value": 65
+      },
+      {
+        "tag": "ARM_ISA_use",
+        "value": 1
+      },
+      {
+        "tag": "THUMB_ISA_use",
+        "value": 2
+      },
+      {
+        "tag": "FP_arch",
+        "value": 3
+      },
+      {
+        "tag": "ABI_PCS_wchar_t",
+        "value": 4
+      },
+      {
+        "tag": "ABI_FP_denormal",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_exceptions",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_number_model",
+        "value": 3
+      },
+      {
+        "tag": "ABI_align_needed",
+        "value": 1
+      },
+      {
+        "tag": "ABI_enum_size",
+        "value": 2
+      },
+      {
+        "tag": "ABI_HardFP_use",
+        "value": 3
+      }
+    ]
+  },
+  "words": {
+    ".rodata": {
+      "width": 1,
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    ".init_array": {
+      "width": 4,
+      "values": [
+        -1,
+        0
+      ]
+    },
+    ".fini_array": {
+      "width": 4,
+      "values": [
+        -1,
+        {
+          "label": "ndef_finalizer"
+        },
+        0
+      ]
+    },
+    ".got": {
+      "width": 4,
+      "values": [
+        0,
+        0,
+        0,
+        {
+          "label": "ndef_plt_start"
+        }
+      ]
+    }
+  },
+  "zero_gaps": [
+    {
+      "name": "page_alignment",
+      "start": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".init_array",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "pre_bss_alignment",
+      "start": {
+        "section": ".got",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".note.gnu.gold-version",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "section_table_alignment",
+      "start": {
+        "section": ".shstrtab",
+        "field": "file_end"
+      },
+      "end": {
+        "align": [
+          {
+            "section": ".shstrtab",
+            "field": "file_end"
+          },
+          4
+        ]
+      }
+    }
+  ],
+  "code": {
+    "origin": 1144,
+    "end": 2504,
+    "required_labels": {
+      "ndef_plt_start": 1144,
+      "ndef_plt_entry": 1164,
+      "ndef_finalizer": 1176,
+      "ndef_finalizer_literal": 1188,
+      "ndef_get_length": 1192,
+      "ndef_generate": 1264,
+      "ndef_extract": 1572,
+      "ndef_parse": 1804,
+      "ndef_parse_literal": 2008,
+      "ndef_get_records": 2012,
+      "ndef_code_end": 2504,
+      "ndef_got": {
+        "section": ".got",
+        "field": "address"
+      },
+      "ndef_dso": {
+        "section": ".bss",
+        "field": "address"
+      },
+      "ndef_tnf": {
+        "section": ".rodata",
+        "field": "address"
+      }
+    }
+  }
+}

@@ -1,0 +1,2227 @@
+{
+  "schema_version": 1,
+  "format": "typed_arm_elf32_etc1",
+  "header": {
+    "type": "DYN",
+    "machine": "ARM",
+    "osabi": "SYSV",
+    "abi_version": 0,
+    "eabi_version": 5,
+    "entry": 0,
+    "program_headers_offset": 52,
+    "section_headers_offset": {
+      "align": [
+        {
+          "section": ".shstrtab",
+          "field": "file_end"
+        },
+        4
+      ]
+    },
+    "section_name_table": ".shstrtab"
+  },
+  "program_headers": [
+    {
+      "type": "PHDR",
+      "offset": 52,
+      "address": 52,
+      "physical_address": 52,
+      "file_size": 192,
+      "memory_size": 192,
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    },
+    {
+      "type": "LOAD",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "flags": [
+        "R",
+        "X"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "LOAD",
+      "offset": {
+        "section": ".init_array",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "file_size": {
+        "subtract": [
+          {
+            "section": ".got",
+            "field": "file_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "offset"
+          }
+        ]
+      },
+      "memory_size": {
+        "subtract": [
+          {
+            "section": ".bss",
+            "field": "memory_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "address"
+          }
+        ]
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "DYNAMIC",
+      "offset": {
+        "section": ".dynamic",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4
+    },
+    {
+      "type": "GNU_STACK",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": 0,
+      "memory_size": 0,
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 0
+    },
+    {
+      "type": "ARM_EXIDX",
+      "offset": {
+        "section": ".ARM.exidx",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    }
+  ],
+  "sections": [
+    {
+      "name": "",
+      "type": "NULL",
+      "flags": [],
+      "address": 0,
+      "offset": 0,
+      "size": 0,
+      "link": null,
+      "info": 0,
+      "align": 0,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".hash",
+      "type": "HASH",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 244,
+      "offset": 244,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": 0,
+      "align": 4,
+      "entry_size": 4,
+      "source": {
+        "kind": "sysv_hash"
+      }
+    },
+    {
+      "name": ".dynsym",
+      "type": "DYNSYM",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 440,
+      "offset": 440,
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 16,
+      "source": {
+        "kind": "symbols"
+      }
+    },
+    {
+      "name": ".dynstr",
+      "type": "STRTAB",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 920,
+      "offset": 920,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "dynamic_strings"
+      }
+    },
+    {
+      "name": ".rel.plt",
+      "type": "REL",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 1388,
+      "offset": 1388,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": ".dynsym",
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "relocations"
+      }
+    },
+    {
+      "name": ".rel.dyn",
+      "type": "REL",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 1420,
+      "offset": 1420,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": ".dynsym",
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "relocations"
+      }
+    },
+    {
+      "name": ".plt",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "address": 1444,
+      "offset": 1444,
+      "size": 68,
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "etc1_plt_start"
+        },
+        "end": {
+          "label": "etc1_finalizer"
+        }
+      }
+    },
+    {
+      "name": ".text",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "address": 1512,
+      "offset": 1512,
+      "size": 3132,
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "etc1_finalizer"
+        },
+        "end": {
+          "label": "etc1_code_end"
+        }
+      }
+    },
+    {
+      "name": ".rodata",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 4644,
+      "offset": 4644,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "codec_tables"
+      }
+    },
+    {
+      "name": ".ARM.exidx",
+      "type": "ARM_EXIDX",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 4836,
+      "offset": 4836,
+      "size": "generated",
+      "link": ".text",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "unwind"
+      }
+    },
+    {
+      "name": ".init_array",
+      "type": "INIT_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 8192,
+      "offset": 8192,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".fini_array",
+      "type": "FINI_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 8200,
+      "offset": 8200,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".dynamic",
+      "type": "DYNAMIC",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 8212,
+      "offset": 8212,
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "dynamic"
+      }
+    },
+    {
+      "name": ".got",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 8412,
+      "offset": 8412,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".bss",
+      "type": "NOBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 8448,
+      "offset": 8448,
+      "size": 16,
+      "link": null,
+      "info": 0,
+      "align": 16,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".note.gnu.gold-version",
+      "type": "NOTE",
+      "flags": [],
+      "address": 0,
+      "offset": 8448,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "note"
+      }
+    },
+    {
+      "name": ".ARM.attributes",
+      "type": "ARM_ATTRIBUTES",
+      "flags": [],
+      "address": 0,
+      "offset": 8472,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "attributes"
+      }
+    },
+    {
+      "name": ".shstrtab",
+      "type": "STRTAB",
+      "flags": [],
+      "address": 0,
+      "offset": 8520,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "section_strings"
+      }
+    }
+  ],
+  "symbols": [
+    {
+      "name": "__aeabi_unwind_cpp_pr0",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "etc1_decode_block",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_decode_block",
+        "isa": "thumb"
+      },
+      "size": 300
+    },
+    {
+      "name": "etc1_encode_block",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_encode_block",
+        "isa": "thumb"
+      },
+      "size": 178
+    },
+    {
+      "name": "etc1_get_encoded_data_size",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_get_encoded_data_size",
+        "isa": "thumb"
+      },
+      "size": 20
+    },
+    {
+      "name": "etc1_pkm_format_header",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_pkm_format_header",
+        "isa": "thumb"
+      },
+      "size": 76
+    },
+    {
+      "name": "memcpy",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "etc1_pkm_get_width",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_pkm_get_width",
+        "isa": "thumb"
+      },
+      "size": 10
+    },
+    {
+      "name": "etc1_pkm_get_height",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_pkm_get_height",
+        "isa": "thumb"
+      },
+      "size": 10
+    },
+    {
+      "name": "etc1_pkm_is_valid",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_pkm_is_valid",
+        "isa": "thumb"
+      },
+      "size": 124
+    },
+    {
+      "name": "memcmp",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "etc1_decode_image",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_decode_image",
+        "isa": "thumb"
+      },
+      "size": 304
+    },
+    {
+      "name": "__stack_chk_fail",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__stack_chk_guard",
+      "binding": "GLOBAL",
+      "type": "OBJECT",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "etc1_encode_image",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "etc1_encode_image",
+        "isa": "thumb"
+      },
+      "size": 408
+    },
+    {
+      "name": "__cxa_finalize",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__dso_handle",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".bss",
+      "value": {
+        "section": ".bss",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__INIT_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".init_array",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__FINI_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".fini_array",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__data_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_edata",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_stack",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": 524288,
+      "size": 0
+    }
+  ],
+  "dynamic_strings": {
+    "needed": [
+      "libc.so",
+      "libstdc++.so",
+      "libm.so"
+    ],
+    "soname": "libETC1.so"
+  },
+  "section_strings": {
+    "order": [
+      ".rodata",
+      ".shstrtab",
+      ".dynamic",
+      ".hash",
+      ".dynsym",
+      ".note.gnu.gold-version",
+      ".rel.dyn",
+      ".dynstr",
+      ".ARM.attributes",
+      ".bss",
+      ".rel.plt",
+      ".got",
+      ".text",
+      ".ARM.exidx",
+      ".fini_array",
+      ".init_array"
+    ],
+    "shared": {
+      ".plt": ".rel.plt"
+    }
+  },
+  "sysv_hash": {
+    "buckets": 17,
+    "insertion": "prepend"
+  },
+  "relocations": {
+    ".rel.plt": [
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            16
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "memcpy"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            20
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "memcmp"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            24
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "__stack_chk_fail"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            28
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "__cxa_finalize"
+      }
+    ],
+    ".rel.dyn": [
+      {
+        "offset": {
+          "section": ".got",
+          "field": "address"
+        },
+        "type": "GLOB_DAT",
+        "symbol": "__stack_chk_guard"
+      }
+    ]
+  },
+  "dynamic": [
+    {
+      "tag": "PLTGOT",
+      "value": {
+        "add": [
+          {
+            "section": ".got",
+            "field": "address"
+          },
+          4
+        ]
+      }
+    },
+    {
+      "tag": "PLTRELSZ",
+      "value": {
+        "section": ".rel.plt",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "JMPREL",
+      "value": {
+        "section": ".rel.plt",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "PLTREL",
+      "value": {
+        "dynamic_tag": "REL"
+      }
+    },
+    {
+      "tag": "REL",
+      "value": {
+        "section": ".rel.dyn",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "RELSZ",
+      "value": {
+        "section": ".rel.dyn",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "RELENT",
+      "value": 8
+    },
+    {
+      "tag": "RELCOUNT",
+      "value": 2
+    },
+    {
+      "tag": "SYMTAB",
+      "value": {
+        "section": ".dynsym",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "SYMENT",
+      "value": 16
+    },
+    {
+      "tag": "STRTAB",
+      "value": {
+        "section": ".dynstr",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "STRSZ",
+      "value": {
+        "section": ".dynstr",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "HASH",
+      "value": {
+        "section": ".hash",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libc.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libstdc++.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libm.so"
+      }
+    },
+    {
+      "tag": "SONAME",
+      "value": {
+        "dynamic_string": "libETC1.so"
+      }
+    },
+    {
+      "tag": "INIT_ARRAY",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "INIT_ARRAYSZ",
+      "value": {
+        "section": ".init_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "FINI_ARRAY",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "FINI_ARRAYSZ",
+      "value": {
+        "section": ".fini_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "TEXTREL",
+      "value": 0
+    },
+    {
+      "tag": "SYMBOLIC",
+      "value": 0
+    },
+    {
+      "tag": "FLAGS",
+      "value": {
+        "dynamic_flags": [
+          "SYMBOLIC",
+          "TEXTREL"
+        ]
+      }
+    },
+    {
+      "tag": "NULL",
+      "value": 0
+    }
+  ],
+  "unwind": [
+    {
+      "start": {
+        "label": "etc1_code_end"
+      },
+      "rule": {
+        "kind": "cantunwind"
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_decode_half"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop_low",
+            "registers": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_decode_block"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 20
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_average_half"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_score_pixel"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 20
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_score_half"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 28
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_choose_colors"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 20
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_score_orientation"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 60
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_encode_block"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 52
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_get_encoded_data_size"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_pkm_format_header"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 6,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_pkm_get_width"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_pkm_is_valid"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 8,
+            "lr": true
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_decode_image"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 108
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "etc1_encode_image"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "advance_sp",
+            "bytes": 140
+          },
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 11,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    }
+  ],
+  "note": {
+    "owner": "GNU",
+    "description": "gold 1.9",
+    "type": 4
+  },
+  "attributes": {
+    "vendor": "aeabi",
+    "scope": "file",
+    "records": [
+      {
+        "tag": "CPU_name",
+        "value": "ARM v7"
+      },
+      {
+        "tag": "CPU_arch",
+        "value": 10
+      },
+      {
+        "tag": "CPU_arch_profile",
+        "value": 65
+      },
+      {
+        "tag": "ARM_ISA_use",
+        "value": 1
+      },
+      {
+        "tag": "THUMB_ISA_use",
+        "value": 2
+      },
+      {
+        "tag": "FP_arch",
+        "value": 3
+      },
+      {
+        "tag": "ABI_PCS_wchar_t",
+        "value": 4
+      },
+      {
+        "tag": "ABI_FP_denormal",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_exceptions",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_number_model",
+        "value": 3
+      },
+      {
+        "tag": "ABI_align_needed",
+        "value": 1
+      },
+      {
+        "tag": "ABI_enum_size",
+        "value": 2
+      },
+      {
+        "tag": "ABI_HardFP_use",
+        "value": 3
+      }
+    ]
+  },
+  "words": {
+    ".init_array": {
+      "width": 4,
+      "values": [
+        4294967295,
+        0
+      ]
+    },
+    ".fini_array": {
+      "width": 4,
+      "values": [
+        4294967295,
+        {
+          "add": [
+            {
+              "label": "etc1_preferred_base"
+            },
+            {
+              "label": "etc1_finalizer"
+            }
+          ]
+        },
+        0
+      ]
+    },
+    ".got": {
+      "width": 4,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        {
+          "label": "etc1_plt_start"
+        },
+        {
+          "label": "etc1_plt_start"
+        },
+        {
+          "label": "etc1_plt_start"
+        },
+        {
+          "label": "etc1_plt_start"
+        }
+      ]
+    }
+  },
+  "zero_gaps": [
+    {
+      "name": "dynamic-string alignment",
+      "start": {
+        "section": ".dynstr",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".rel.plt",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "zero area before PLT",
+      "start": {
+        "section": ".rel.dyn",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".plt",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "load-page alignment",
+      "start": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".init_array",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "pre-BSS alignment",
+      "start": {
+        "section": ".got",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".bss",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "section-table alignment",
+      "start": {
+        "section": ".shstrtab",
+        "field": "file_end"
+      },
+      "end": {
+        "align": [
+          {
+            "section": ".shstrtab",
+            "field": "file_end"
+          },
+          4
+        ]
+      }
+    }
+  ],
+  "code": {
+    "origin": 1444,
+    "end": 4644,
+    "required_labels": {
+      "etc1_code_start": 1444,
+      "etc1_plt_start": 1444,
+      "etc1_code_end": 4644,
+      "etc1_finalizer_literal": 1524,
+      "etc1_rodata": 4644,
+      "etc1_delta_map": 4644,
+      "etc1_modifiers": 4676,
+      "etc1_pkm_signature": 4804,
+      "etc1_height_masks": 4812,
+      "etc1_width_masks": 4824,
+      "etc1_guard_got": 8412,
+      "etc1_pltgot": 8416,
+      "etc1_dso_handle": 8448,
+      "etc1_preferred_base": 531628032,
+      "etc1_code_origin": 1444,
+      "etc1_memcpy_plt": 1464,
+      "etc1_memcmp_plt": 1476,
+      "etc1_failure_plt": 1488,
+      "etc1_finalize_plt": 1500,
+      "etc1_finalizer": 1512,
+      "etc1_decode_half": 1528,
+      "etc1_decode_block": 1740,
+      "etc1_average_half": 2040,
+      "etc1_score_pixel": 2292,
+      "etc1_score_half": 2500,
+      "etc1_choose_colors": 2784,
+      "etc1_score_orientation": 3280,
+      "etc1_encode_block": 3508,
+      "etc1_get_encoded_data_size": 3688,
+      "etc1_pkm_format_header": 3708,
+      "etc1_pkm_get_width": 3784,
+      "etc1_pkm_get_height": 3796,
+      "etc1_pkm_is_valid": 3808,
+      "etc1_decode_image": 3932,
+      "etc1_encode_image": 4236,
+      "etc1_at_05a4": 1444,
+      "etc1_at_05b4": 1460,
+      "etc1_at_05b8": 1464,
+      "etc1_at_05c4": 1476,
+      "etc1_at_05d0": 1488,
+      "etc1_at_05dc": 1500,
+      "etc1_at_05e8": 1512,
+      "etc1_at_05f4": 1524,
+      "etc1_at_05f8": 1528,
+      "etc1_at_061c": 1564,
+      "etc1_at_0620": 1568,
+      "etc1_at_0636": 1590,
+      "etc1_at_0682": 1666,
+      "etc1_at_0694": 1684,
+      "etc1_at_069c": 1692,
+      "etc1_at_06bc": 1724,
+      "etc1_at_06ca": 1738,
+      "etc1_at_06cc": 1740,
+      "etc1_at_077c": 1916,
+      "etc1_at_07aa": 1962,
+      "etc1_at_07f0": 2032,
+      "etc1_at_07f4": 2036,
+      "etc1_at_07f8": 2040,
+      "etc1_at_0826": 2086,
+      "etc1_at_0830": 2096,
+      "etc1_at_0850": 2128,
+      "etc1_at_0866": 2150,
+      "etc1_at_0892": 2194,
+      "etc1_at_08a4": 2212,
+      "etc1_at_08b0": 2224,
+      "etc1_at_08cc": 2252,
+      "etc1_at_08dc": 2268,
+      "etc1_at_08f2": 2290,
+      "etc1_at_08f4": 2292,
+      "etc1_at_091e": 2334,
+      "etc1_at_0940": 2368,
+      "etc1_at_095a": 2394,
+      "etc1_at_0962": 2402,
+      "etc1_at_098e": 2446,
+      "etc1_at_099e": 2462,
+      "etc1_at_09c2": 2498,
+      "etc1_at_09c4": 2500,
+      "etc1_at_0a06": 2566,
+      "etc1_at_0a0e": 2574,
+      "etc1_at_0a38": 2616,
+      "etc1_at_0a56": 2646,
+      "etc1_at_0a86": 2694,
+      "etc1_at_0aae": 2734,
+      "etc1_at_0acc": 2764,
+      "etc1_at_0ad4": 2772,
+      "etc1_at_0ae0": 2784,
+      "etc1_at_0bfe": 3070,
+      "etc1_at_0cb2": 3250,
+      "etc1_at_0cd0": 3280,
+      "etc1_at_0d0c": 3340,
+      "etc1_at_0d46": 3398,
+      "etc1_at_0d64": 3428,
+      "etc1_at_0d92": 3474,
+      "etc1_at_0d9a": 3482,
+      "etc1_at_0da4": 3492,
+      "etc1_at_0daa": 3498,
+      "etc1_at_0dac": 3500,
+      "etc1_at_0db0": 3504,
+      "etc1_at_0db4": 3508,
+      "etc1_at_0e66": 3686,
+      "etc1_at_0e68": 3688,
+      "etc1_at_0e7c": 3708,
+      "etc1_at_0ec2": 3778,
+      "etc1_at_0ec4": 3780,
+      "etc1_at_0ec8": 3784,
+      "etc1_at_0ed2": 3794,
+      "etc1_at_0ed4": 3796,
+      "etc1_at_0ede": 3806,
+      "etc1_at_0ee0": 3808,
+      "etc1_at_0f52": 3922,
+      "etc1_at_0f54": 3924,
+      "etc1_at_0f58": 3928,
+      "etc1_at_0f5c": 3932,
+      "etc1_at_0fb0": 4016,
+      "etc1_at_0fc4": 4036,
+      "etc1_at_0fee": 4078,
+      "etc1_at_0ffc": 4092,
+      "etc1_at_1008": 4104,
+      "etc1_at_1032": 4146,
+      "etc1_at_103c": 4156,
+      "etc1_at_1044": 4164,
+      "etc1_at_1050": 4176,
+      "etc1_at_105e": 4190,
+      "etc1_at_1068": 4200,
+      "etc1_at_107c": 4220,
+      "etc1_at_1082": 4226,
+      "etc1_at_1084": 4228,
+      "etc1_at_1088": 4232,
+      "etc1_at_108c": 4236,
+      "etc1_at_10ee": 4334,
+      "etc1_at_111a": 4378,
+      "etc1_at_114a": 4426,
+      "etc1_at_1158": 4440,
+      "etc1_at_1164": 4452,
+      "etc1_at_11a2": 4514,
+      "etc1_at_11aa": 4522,
+      "etc1_at_11b2": 4530,
+      "etc1_at_11da": 4570,
+      "etc1_at_11ec": 4588,
+      "etc1_at_11f8": 4600,
+      "etc1_at_120c": 4620,
+      "etc1_at_1212": 4626,
+      "etc1_at_1214": 4628,
+      "etc1_at_1218": 4632,
+      "etc1_at_121c": 4636,
+      "etc1_at_1220": 4640
+    }
+  },
+  "code_intervals": [
+    {
+      "name": "etc1_plt_resolver 0x5a4 arm",
+      "start": {
+        "label": "etc1_at_05a4"
+      },
+      "end": {
+        "label": "etc1_at_05b4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_plt_resolver 0x5b4 literal",
+      "start": {
+        "label": "etc1_at_05b4"
+      },
+      "end": {
+        "label": "etc1_at_05b8"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_memcpy_plt 0x5b8 arm",
+      "start": {
+        "label": "etc1_at_05b8"
+      },
+      "end": {
+        "label": "etc1_at_05c4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_memcmp_plt 0x5c4 arm",
+      "start": {
+        "label": "etc1_at_05c4"
+      },
+      "end": {
+        "label": "etc1_at_05d0"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_failure_plt 0x5d0 arm",
+      "start": {
+        "label": "etc1_at_05d0"
+      },
+      "end": {
+        "label": "etc1_at_05dc"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_finalize_plt 0x5dc arm",
+      "start": {
+        "label": "etc1_at_05dc"
+      },
+      "end": {
+        "label": "etc1_at_05e8"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_finalizer 0x5e8 arm",
+      "start": {
+        "label": "etc1_at_05e8"
+      },
+      "end": {
+        "label": "etc1_at_05f4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_finalizer 0x5f4 literal",
+      "start": {
+        "label": "etc1_at_05f4"
+      },
+      "end": {
+        "label": "etc1_at_05f8"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_decode_half 0x5f8 thumb",
+      "start": {
+        "label": "etc1_at_05f8"
+      },
+      "end": {
+        "label": "etc1_at_06ca"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_decode_half 0x6ca nop",
+      "start": {
+        "label": "etc1_at_06ca"
+      },
+      "end": {
+        "label": "etc1_at_06cc"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_decode_block 0x6cc thumb",
+      "start": {
+        "label": "etc1_at_06cc"
+      },
+      "end": {
+        "label": "etc1_at_07f0"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_decode_block 0x7f0 literal",
+      "start": {
+        "label": "etc1_at_07f0"
+      },
+      "end": {
+        "label": "etc1_at_07f4"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_decode_block 0x7f4 literal",
+      "start": {
+        "label": "etc1_at_07f4"
+      },
+      "end": {
+        "label": "etc1_at_07f8"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_average_half 0x7f8 thumb",
+      "start": {
+        "label": "etc1_at_07f8"
+      },
+      "end": {
+        "label": "etc1_at_08f2"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_average_half 0x8f2 nop",
+      "start": {
+        "label": "etc1_at_08f2"
+      },
+      "end": {
+        "label": "etc1_at_08f4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_pixel 0x8f4 thumb",
+      "start": {
+        "label": "etc1_at_08f4"
+      },
+      "end": {
+        "label": "etc1_at_09c2"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_pixel 0x9c2 nop",
+      "start": {
+        "label": "etc1_at_09c2"
+      },
+      "end": {
+        "label": "etc1_at_09c4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_half 0x9c4 thumb",
+      "start": {
+        "label": "etc1_at_09c4"
+      },
+      "end": {
+        "label": "etc1_at_0ae0"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_choose_colors 0xae0 thumb",
+      "start": {
+        "label": "etc1_at_0ae0"
+      },
+      "end": {
+        "label": "etc1_at_0cd0"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_orientation 0xcd0 thumb",
+      "start": {
+        "label": "etc1_at_0cd0"
+      },
+      "end": {
+        "label": "etc1_at_0daa"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_orientation 0xdaa nop",
+      "start": {
+        "label": "etc1_at_0daa"
+      },
+      "end": {
+        "label": "etc1_at_0dac"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_score_orientation 0xdac literal",
+      "start": {
+        "label": "etc1_at_0dac"
+      },
+      "end": {
+        "label": "etc1_at_0db0"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_score_orientation 0xdb0 literal",
+      "start": {
+        "label": "etc1_at_0db0"
+      },
+      "end": {
+        "label": "etc1_at_0db4"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_encode_block 0xdb4 thumb",
+      "start": {
+        "label": "etc1_at_0db4"
+      },
+      "end": {
+        "label": "etc1_at_0e66"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_encode_block 0xe66 nop",
+      "start": {
+        "label": "etc1_at_0e66"
+      },
+      "end": {
+        "label": "etc1_at_0e68"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_get_encoded_data_size 0xe68 thumb",
+      "start": {
+        "label": "etc1_at_0e68"
+      },
+      "end": {
+        "label": "etc1_at_0e7c"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_format_header 0xe7c thumb",
+      "start": {
+        "label": "etc1_at_0e7c"
+      },
+      "end": {
+        "label": "etc1_at_0ec2"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_format_header 0xec2 nop",
+      "start": {
+        "label": "etc1_at_0ec2"
+      },
+      "end": {
+        "label": "etc1_at_0ec4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_format_header 0xec4 literal",
+      "start": {
+        "label": "etc1_at_0ec4"
+      },
+      "end": {
+        "label": "etc1_at_0ec8"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_pkm_get_width 0xec8 thumb",
+      "start": {
+        "label": "etc1_at_0ec8"
+      },
+      "end": {
+        "label": "etc1_at_0ed2"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_get_width 0xed2 nop",
+      "start": {
+        "label": "etc1_at_0ed2"
+      },
+      "end": {
+        "label": "etc1_at_0ed4"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_get_height 0xed4 thumb",
+      "start": {
+        "label": "etc1_at_0ed4"
+      },
+      "end": {
+        "label": "etc1_at_0ede"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_get_height 0xede nop",
+      "start": {
+        "label": "etc1_at_0ede"
+      },
+      "end": {
+        "label": "etc1_at_0ee0"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_is_valid 0xee0 thumb",
+      "start": {
+        "label": "etc1_at_0ee0"
+      },
+      "end": {
+        "label": "etc1_at_0f58"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_pkm_is_valid 0xf58 literal",
+      "start": {
+        "label": "etc1_at_0f58"
+      },
+      "end": {
+        "label": "etc1_at_0f5c"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_decode_image 0xf5c thumb",
+      "start": {
+        "label": "etc1_at_0f5c"
+      },
+      "end": {
+        "label": "etc1_at_1082"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_decode_image 0x1082 nop",
+      "start": {
+        "label": "etc1_at_1082"
+      },
+      "end": {
+        "label": "etc1_at_1084"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_decode_image 0x1084 literal",
+      "start": {
+        "label": "etc1_at_1084"
+      },
+      "end": {
+        "label": "etc1_at_1088"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_decode_image 0x1088 literal",
+      "start": {
+        "label": "etc1_at_1088"
+      },
+      "end": {
+        "label": "etc1_at_108c"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_encode_image 0x108c thumb",
+      "start": {
+        "label": "etc1_at_108c"
+      },
+      "end": {
+        "label": "etc1_at_1212"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_encode_image 0x1212 nop",
+      "start": {
+        "label": "etc1_at_1212"
+      },
+      "end": {
+        "label": "etc1_at_1214"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "etc1_encode_image 0x1214 literal",
+      "start": {
+        "label": "etc1_at_1214"
+      },
+      "end": {
+        "label": "etc1_at_1218"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_encode_image 0x1218 literal",
+      "start": {
+        "label": "etc1_at_1218"
+      },
+      "end": {
+        "label": "etc1_at_121c"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_encode_image 0x121c literal",
+      "start": {
+        "label": "etc1_at_121c"
+      },
+      "end": {
+        "label": "etc1_at_1220"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "etc1_encode_image 0x1220 literal",
+      "start": {
+        "label": "etc1_at_1220"
+      },
+      "end": {
+        "label": "etc1_code_end"
+      },
+      "category": "authored_address_literals"
+    }
+  ],
+  "trailer": {
+    "preferred_base": {
+      "label": "etc1_preferred_base"
+    },
+    "signature": "PRE "
+  },
+  "codec_tables": {
+    "delta_map": [
+      0,
+      1,
+      2,
+      3,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "modifier_pairs": [
+      [
+        2,
+        8
+      ],
+      [
+        5,
+        17
+      ],
+      [
+        9,
+        29
+      ],
+      [
+        13,
+        42
+      ],
+      [
+        18,
+        60
+      ],
+      [
+        24,
+        80
+      ],
+      [
+        33,
+        106
+      ],
+      [
+        47,
+        183
+      ]
+    ],
+    "pkm_signature": "PKM 10",
+    "height_masks": [
+      0,
+      15,
+      255,
+      4095,
+      65535
+    ],
+    "width_masks": [
+      0,
+      4369,
+      13107,
+      30583,
+      65535
+    ]
+  }
+}

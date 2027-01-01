@@ -1,0 +1,1594 @@
+{
+  "schema_version": 1,
+  "format": "typed_arm_elf32_jnigraphics",
+  "header": {
+    "type": "DYN",
+    "machine": "ARM",
+    "osabi": "SYSV",
+    "abi_version": 0,
+    "eabi_version": 5,
+    "entry": 0,
+    "program_headers_offset": 52,
+    "section_headers_offset": {
+      "align": [
+        {
+          "section": ".shstrtab",
+          "field": "file_end"
+        },
+        4
+      ]
+    },
+    "section_name_table": ".shstrtab"
+  },
+  "program_headers": [
+    {
+      "type": "PHDR",
+      "offset": 52,
+      "address": 52,
+      "physical_address": 52,
+      "file_size": 192,
+      "memory_size": 192,
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    },
+    {
+      "type": "LOAD",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "flags": [
+        "R",
+        "X"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "LOAD",
+      "offset": {
+        "section": ".init_array",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "file_size": {
+        "subtract": [
+          {
+            "section": ".got",
+            "field": "file_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "offset"
+          }
+        ]
+      },
+      "memory_size": {
+        "subtract": [
+          {
+            "section": ".bss",
+            "field": "memory_end"
+          },
+          {
+            "section": ".init_array",
+            "field": "address"
+          }
+        ]
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4096
+    },
+    {
+      "type": "DYNAMIC",
+      "offset": {
+        "section": ".dynamic",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".dynamic",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".dynamic",
+        "field": "size"
+      },
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 4
+    },
+    {
+      "type": "GNU_STACK",
+      "offset": 0,
+      "address": 0,
+      "physical_address": 0,
+      "file_size": 0,
+      "memory_size": 0,
+      "flags": [
+        "R",
+        "W"
+      ],
+      "align": 0
+    },
+    {
+      "type": "ARM_EXIDX",
+      "offset": {
+        "section": ".ARM.exidx",
+        "field": "offset"
+      },
+      "address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "physical_address": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "file_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "memory_size": {
+        "section": ".ARM.exidx",
+        "field": "size"
+      },
+      "flags": [
+        "R"
+      ],
+      "align": 4
+    }
+  ],
+  "sections": [
+    {
+      "name": "",
+      "type": "NULL",
+      "flags": [],
+      "address": 0,
+      "offset": 0,
+      "size": 0,
+      "link": null,
+      "info": 0,
+      "align": 0,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".hash",
+      "type": "HASH",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 244,
+      "offset": 244,
+      "size": "generated",
+      "link": ".dynsym",
+      "info": 0,
+      "align": 4,
+      "entry_size": 4,
+      "source": {
+        "kind": "sysv_hash"
+      }
+    },
+    {
+      "name": ".dynsym",
+      "type": "DYNSYM",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 412,
+      "offset": {
+        "section": ".hash",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 16,
+      "source": {
+        "kind": "symbols"
+      }
+    },
+    {
+      "name": ".dynstr",
+      "type": "STRTAB",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 780,
+      "offset": {
+        "section": ".dynsym",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "dynamic_strings"
+      }
+    },
+    {
+      "name": ".rel.plt",
+      "type": "REL",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 1244,
+      "offset": {
+        "align": [
+          {
+            "section": ".dynstr",
+            "field": "file_end"
+          },
+          4
+        ]
+      },
+      "size": "generated",
+      "link": ".dynsym",
+      "info": ".dynsym",
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "relocations"
+      }
+    },
+    {
+      "name": ".plt",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "address": 1292,
+      "offset": {
+        "add": [
+          {
+            "section": ".rel.plt",
+            "field": "file_end"
+          },
+          16
+        ]
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "jnigraphics_plt_start"
+        },
+        "end": {
+          "label": "jnigraphics_finalize"
+        }
+      }
+    },
+    {
+      "name": ".text",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "EXEC"
+      ],
+      "address": 1360,
+      "offset": {
+        "section": ".plt",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "code",
+        "start": {
+          "label": "jnigraphics_finalize"
+        },
+        "end": {
+          "label": "jnigraphics_code_end"
+        }
+      }
+    },
+    {
+      "name": ".ARM.exidx",
+      "type": "ARM_EXIDX",
+      "flags": [
+        "ALLOC"
+      ],
+      "address": 1604,
+      "offset": {
+        "section": ".text",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": ".text",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "unwind"
+      }
+    },
+    {
+      "name": ".init_array",
+      "type": "INIT_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 4096,
+      "offset": 4096,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".fini_array",
+      "type": "FINI_ARRAY",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 4104,
+      "offset": {
+        "section": ".init_array",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".dynamic",
+      "type": "DYNAMIC",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 4116,
+      "offset": {
+        "section": ".fini_array",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": ".dynstr",
+      "info": 0,
+      "align": 4,
+      "entry_size": 8,
+      "source": {
+        "kind": "dynamic"
+      }
+    },
+    {
+      "name": ".got",
+      "type": "PROGBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 4332,
+      "offset": {
+        "section": ".dynamic",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "words"
+      }
+    },
+    {
+      "name": ".bss",
+      "type": "NOBITS",
+      "flags": [
+        "ALLOC",
+        "WRITE"
+      ],
+      "address": 4368,
+      "offset": 4368,
+      "size": 16,
+      "link": null,
+      "info": 0,
+      "align": 16,
+      "entry_size": 0,
+      "source": {
+        "kind": "none"
+      }
+    },
+    {
+      "name": ".note.gnu.gold-version",
+      "type": "NOTE",
+      "flags": [],
+      "address": 0,
+      "offset": 4368,
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 4,
+      "entry_size": 0,
+      "source": {
+        "kind": "note"
+      }
+    },
+    {
+      "name": ".ARM.attributes",
+      "type": "ARM_ATTRIBUTES",
+      "flags": [],
+      "address": 0,
+      "offset": {
+        "section": ".note.gnu.gold-version",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "attributes"
+      }
+    },
+    {
+      "name": ".shstrtab",
+      "type": "STRTAB",
+      "flags": [],
+      "address": 0,
+      "offset": {
+        "section": ".ARM.attributes",
+        "field": "file_end"
+      },
+      "size": "generated",
+      "link": null,
+      "info": 0,
+      "align": 1,
+      "entry_size": 0,
+      "source": {
+        "kind": "section_strings"
+      }
+    }
+  ],
+  "symbols": [
+    {
+      "name": "AndroidBitmap_getInfo",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "jnigraphics_get_info",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "jnigraphics_get_info_end"
+          },
+          {
+            "label": "jnigraphics_get_info"
+          }
+        ]
+      }
+    },
+    {
+      "name": "_ZN11GraphicsJNI15getNativeBitmapEP7_JNIEnvP8_jobject",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__aeabi_unwind_cpp_pr0",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "AndroidBitmap_unlockPixels",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "jnigraphics_unlock_pixels",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "jnigraphics_unlock_end"
+          },
+          {
+            "label": "jnigraphics_unlock_pixels"
+          }
+        ]
+      }
+    },
+    {
+      "name": "_ZNK8SkBitmap12unlockPixelsEv",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "AndroidBitmap_lockPixels",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": ".text",
+      "value": {
+        "function": "jnigraphics_lock_pixels",
+        "isa": "thumb"
+      },
+      "size": {
+        "subtract": [
+          {
+            "label": "jnigraphics_code_end"
+          },
+          {
+            "label": "jnigraphics_lock_pixels"
+          }
+        ]
+      }
+    },
+    {
+      "name": "_ZNK8SkBitmap10lockPixelsEv",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__cxa_finalize",
+      "binding": "GLOBAL",
+      "type": "FUNC",
+      "visibility": "DEFAULT",
+      "section": "UNDEF",
+      "value": 0,
+      "size": 0
+    },
+    {
+      "name": "__dso_handle",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".bss",
+      "value": {
+        "section": ".bss",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__INIT_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".init_array",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__FINI_ARRAY__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": ".fini_array",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "address"
+      },
+      "size": 0
+    },
+    {
+      "name": "__exidx_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".ARM.exidx",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__data_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_edata",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_start__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".got",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__bss_end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "__end__",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_end",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": {
+        "section": ".bss",
+        "field": "memory_end"
+      },
+      "size": 0
+    },
+    {
+      "name": "_stack",
+      "binding": "GLOBAL",
+      "type": "NOTYPE",
+      "visibility": "DEFAULT",
+      "section": "ABS",
+      "value": 524288,
+      "size": 0
+    }
+  ],
+  "dynamic_strings": {
+    "needed": [
+      "libandroid_runtime.so",
+      "libskia.so",
+      "libc.so",
+      "libstdc++.so",
+      "libm.so"
+    ],
+    "soname": "libjnigraphics.so"
+  },
+  "section_strings": {
+    "order": [
+      ".shstrtab",
+      ".dynamic",
+      ".hash",
+      ".dynsym",
+      ".note.gnu.gold-version",
+      ".dynstr",
+      ".ARM.attributes",
+      ".bss",
+      ".rel.plt",
+      ".got",
+      ".text",
+      ".ARM.exidx",
+      ".fini_array",
+      ".init_array"
+    ],
+    "shared": {
+      ".plt": ".rel.plt"
+    }
+  },
+  "sysv_hash": {
+    "buckets": 17,
+    "insertion": "prepend"
+  },
+  "relocations": {
+    ".rel.plt": [
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            12
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "_ZN11GraphicsJNI15getNativeBitmapEP7_JNIEnvP8_jobject"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            16
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "_ZNK8SkBitmap12unlockPixelsEv"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            20
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "_ZNK8SkBitmap10lockPixelsEv"
+      },
+      {
+        "offset": {
+          "add": [
+            {
+              "section": ".got",
+              "field": "address"
+            },
+            24
+          ]
+        },
+        "type": "JUMP_SLOT",
+        "symbol": "__cxa_finalize"
+      }
+    ]
+  },
+  "dynamic": [
+    {
+      "tag": "PLTGOT",
+      "value": {
+        "section": ".got",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "PLTRELSZ",
+      "value": {
+        "section": ".rel.plt",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "JMPREL",
+      "value": {
+        "section": ".rel.plt",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "PLTREL",
+      "value": {
+        "dynamic_tag": "REL"
+      }
+    },
+    {
+      "tag": "RELENT",
+      "value": 8
+    },
+    {
+      "tag": "RELCOUNT",
+      "value": 2
+    },
+    {
+      "tag": "SYMTAB",
+      "value": {
+        "section": ".dynsym",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "SYMENT",
+      "value": {
+        "section": ".dynsym",
+        "field": "entry_size"
+      }
+    },
+    {
+      "tag": "STRTAB",
+      "value": {
+        "section": ".dynstr",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "STRSZ",
+      "value": {
+        "section": ".dynstr",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "HASH",
+      "value": {
+        "section": ".hash",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libandroid_runtime.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libskia.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libc.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libstdc++.so"
+      }
+    },
+    {
+      "tag": "NEEDED",
+      "value": {
+        "dynamic_string": "libm.so"
+      }
+    },
+    {
+      "tag": "SONAME",
+      "value": {
+        "dynamic_string": "libjnigraphics.so"
+      }
+    },
+    {
+      "tag": "INIT_ARRAY",
+      "value": {
+        "section": ".init_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "INIT_ARRAYSZ",
+      "value": {
+        "section": ".init_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "FINI_ARRAY",
+      "value": {
+        "section": ".fini_array",
+        "field": "address"
+      }
+    },
+    {
+      "tag": "FINI_ARRAYSZ",
+      "value": {
+        "section": ".fini_array",
+        "field": "size"
+      }
+    },
+    {
+      "tag": "TEXTREL",
+      "value": 0
+    },
+    {
+      "tag": "SYMBOLIC",
+      "value": 0
+    },
+    {
+      "tag": "FLAGS",
+      "value": {
+        "dynamic_flags": [
+          "SYMBOLIC",
+          "TEXTREL"
+        ]
+      }
+    },
+    {
+      "tag": "NULL",
+      "value": 0
+    },
+    {
+      "tag": "FLAGS",
+      "value": {
+        "dynamic_flags": [
+          "SYMBOLIC",
+          "TEXTREL"
+        ]
+      }
+    },
+    {
+      "tag": "NULL",
+      "value": 0
+    }
+  ],
+  "unwind": [
+    {
+      "start": {
+        "label": "jnigraphics_code_end"
+      },
+      "rule": {
+        "kind": "cantunwind"
+      }
+    },
+    {
+      "start": {
+        "label": "jnigraphics_get_info"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 6,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "jnigraphics_unlock_pixels"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 4,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    },
+    {
+      "start": {
+        "label": "jnigraphics_lock_pixels"
+      },
+      "rule": {
+        "kind": "compact",
+        "personality": 0,
+        "operations": [
+          {
+            "op": "pop",
+            "first": 4,
+            "last": 6,
+            "lr": true
+          },
+          {
+            "op": "finish"
+          },
+          {
+            "op": "finish"
+          }
+        ]
+      }
+    }
+  ],
+  "note": {
+    "owner": "GNU",
+    "description": "gold 1.9",
+    "type": 4
+  },
+  "attributes": {
+    "vendor": "aeabi",
+    "scope": "file",
+    "records": [
+      {
+        "tag": "CPU_name",
+        "value": "ARM v7"
+      },
+      {
+        "tag": "CPU_arch",
+        "value": 10
+      },
+      {
+        "tag": "CPU_arch_profile",
+        "value": 65
+      },
+      {
+        "tag": "ARM_ISA_use",
+        "value": 1
+      },
+      {
+        "tag": "THUMB_ISA_use",
+        "value": 2
+      },
+      {
+        "tag": "FP_arch",
+        "value": 3
+      },
+      {
+        "tag": "ABI_PCS_wchar_t",
+        "value": 4
+      },
+      {
+        "tag": "ABI_FP_denormal",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_exceptions",
+        "value": 1
+      },
+      {
+        "tag": "ABI_FP_number_model",
+        "value": 3
+      },
+      {
+        "tag": "ABI_align_needed",
+        "value": 1
+      },
+      {
+        "tag": "ABI_enum_size",
+        "value": 2
+      },
+      {
+        "tag": "ABI_HardFP_use",
+        "value": 3
+      }
+    ]
+  },
+  "words": {
+    ".init_array": {
+      "width": 4,
+      "values": [
+        -1,
+        0
+      ]
+    },
+    ".fini_array": {
+      "width": 4,
+      "values": [
+        -1,
+        {
+          "add": [
+            {
+              "label": "jnigraphics_preferred_base"
+            },
+            {
+              "function": "jnigraphics_finalize",
+              "isa": "arm"
+            }
+          ]
+        },
+        0
+      ]
+    },
+    ".got": {
+      "width": 4,
+      "values": [
+        0,
+        0,
+        0,
+        {
+          "label": "jnigraphics_plt_start"
+        },
+        {
+          "label": "jnigraphics_plt_start"
+        },
+        {
+          "label": "jnigraphics_plt_start"
+        },
+        {
+          "label": "jnigraphics_plt_start"
+        }
+      ]
+    }
+  },
+  "zero_gaps": [
+    {
+      "name": "dynamic-string alignment",
+      "start": {
+        "section": ".dynstr",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".rel.plt",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "zero area before PLT",
+      "start": {
+        "section": ".rel.plt",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".plt",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "load-page alignment",
+      "start": {
+        "section": ".ARM.exidx",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".init_array",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "pre-BSS alignment",
+      "start": {
+        "section": ".got",
+        "field": "file_end"
+      },
+      "end": {
+        "section": ".bss",
+        "field": "offset"
+      }
+    },
+    {
+      "name": "section-table alignment",
+      "start": {
+        "section": ".shstrtab",
+        "field": "file_end"
+      },
+      "end": {
+        "align": [
+          {
+            "section": ".shstrtab",
+            "field": "file_end"
+          },
+          4
+        ]
+      }
+    }
+  ],
+  "code": {
+    "origin": 1292,
+    "end": 1604,
+    "required_labels": {
+      "jnigraphics_plt_start": {
+        "section": ".plt",
+        "field": "address"
+      },
+      "jnigraphics_plt_lookup": {
+        "add": [
+          {
+            "section": ".plt",
+            "field": "address"
+          },
+          20
+        ]
+      },
+      "jnigraphics_plt_unlock": {
+        "add": [
+          {
+            "section": ".plt",
+            "field": "address"
+          },
+          32
+        ]
+      },
+      "jnigraphics_plt_lock": {
+        "add": [
+          {
+            "section": ".plt",
+            "field": "address"
+          },
+          44
+        ]
+      },
+      "jnigraphics_plt_finalize": {
+        "add": [
+          {
+            "section": ".plt",
+            "field": "address"
+          },
+          56
+        ]
+      },
+      "jnigraphics_finalize": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          0
+        ]
+      },
+      "jnigraphics_finalize_literal": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          12
+        ]
+      },
+      "jnigraphics_get_info": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          16
+        ]
+      },
+      "jnigraphics_info_tbb": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          86
+        ]
+      },
+      "jnigraphics_info_table": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          90
+        ]
+      },
+      "jnigraphics_info_table_end": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          95
+        ]
+      },
+      "jnigraphics_info_after_table": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          96
+        ]
+      },
+      "jnigraphics_info_fmt1": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          96
+        ]
+      },
+      "jnigraphics_info_fmt4": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          100
+        ]
+      },
+      "jnigraphics_info_fmt7": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          104
+        ]
+      },
+      "jnigraphics_info_fmt8": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          112
+        ]
+      },
+      "jnigraphics_info_default": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          116
+        ]
+      },
+      "jnigraphics_get_info_end": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          122
+        ]
+      },
+      "jnigraphics_unlock_pixels": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          124
+        ]
+      },
+      "jnigraphics_unlock_end": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          170
+        ]
+      },
+      "jnigraphics_lock_pixels": {
+        "add": [
+          {
+            "section": ".text",
+            "field": "address"
+          },
+          172
+        ]
+      },
+      "jnigraphics_code_end": {
+        "section": ".text",
+        "field": "memory_end"
+      },
+      "jnigraphics_got": {
+        "section": ".got",
+        "field": "address"
+      },
+      "jnigraphics_dso": {
+        "section": ".bss",
+        "field": "address"
+      },
+      "jnigraphics_preferred_base": 517996544
+    }
+  },
+  "code_intervals": [
+    {
+      "name": "ARM PLT",
+      "start": {
+        "label": "jnigraphics_plt_start"
+      },
+      "end": {
+        "label": "jnigraphics_finalize"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "ARM finalizer and preferred-base literal",
+      "start": {
+        "label": "jnigraphics_finalize"
+      },
+      "end": {
+        "label": "jnigraphics_get_info"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb getInfo prefix",
+      "start": {
+        "label": "jnigraphics_get_info"
+      },
+      "end": {
+        "label": "jnigraphics_info_table"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb branch-offset table",
+      "start": {
+        "label": "jnigraphics_info_table"
+      },
+      "end": {
+        "label": "jnigraphics_info_table_end"
+      },
+      "category": "authored_address_literals"
+    },
+    {
+      "name": "branch-table zero alignment",
+      "start": {
+        "label": "jnigraphics_info_table_end"
+      },
+      "end": {
+        "label": "jnigraphics_info_after_table"
+      },
+      "category": "zero_padding"
+    },
+    {
+      "name": "Thumb getInfo suffix",
+      "start": {
+        "label": "jnigraphics_info_after_table"
+      },
+      "end": {
+        "label": "jnigraphics_get_info_end"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb NOP after getInfo",
+      "start": {
+        "label": "jnigraphics_get_info_end"
+      },
+      "end": {
+        "label": "jnigraphics_unlock_pixels"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb unlockPixels",
+      "start": {
+        "label": "jnigraphics_unlock_pixels"
+      },
+      "end": {
+        "label": "jnigraphics_unlock_end"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb NOP after unlockPixels",
+      "start": {
+        "label": "jnigraphics_unlock_end"
+      },
+      "end": {
+        "label": "jnigraphics_lock_pixels"
+      },
+      "category": "authored_code"
+    },
+    {
+      "name": "Thumb lockPixels",
+      "start": {
+        "label": "jnigraphics_lock_pixels"
+      },
+      "end": {
+        "label": "jnigraphics_code_end"
+      },
+      "category": "authored_code"
+    }
+  ],
+  "trailer": {
+    "preferred_base": {
+      "label": "jnigraphics_preferred_base"
+    },
+    "signature": "PRE "
+  }
+}

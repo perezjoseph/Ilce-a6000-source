@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "format": "upnp_service_state_descriptions",
+  "partition": 15,
+  "namespace": "urn:schemas-upnp-org:service-1-0",
+  "specification_version": {"major": 1, "minor": 0},
+  "serialization": {
+    "xml_version": "1.0",
+    "line_ending": "crlf",
+    "indent": "  ",
+    "declaration_profiles": {
+      "explicit_utf8": {"encoding": "utf-8", "space_before_close": false},
+      "version_only": {"encoding": null, "space_before_close": true}
+    }
+  },
+  "documents": [
+    {
+      "path": "share/network/dlna/ScalarWebApiDesc.xml",
+      "declaration_profile": "explicit_utf8",
+      "state_variables": [
+        {"name": "X_ScalarWebAPI", "data_type": "string", "send_events": false}
+      ]
+    },
+    {
+      "path": "share/network/mtp/ServiceDescription.xml",
+      "declaration_profile": "version_only",
+      "state_variables": [
+        {"name": "X_MtpNullVariable", "data_type": "string", "send_events": false}
+      ]
+    }
+  ]
+}

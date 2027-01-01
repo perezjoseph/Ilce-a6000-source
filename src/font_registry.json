@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "format": "font_registry",
+  "partition": 15,
+  "path": "share/app/fontlist.dat",
+  "inode": 104017,
+  "serialization": {"line_ending": "lf", "final_newline": true},
+  "records": [
+    {"alias": "FONT_UNIVERS", "font_path": "/usr/share/app/UniversOTS-SJ_wIcon.ltt", "value_a": 0, "value_b": 0, "separator_tabs": [1, 3, 1]},
+    {"alias": "FONT_JAPANESE", "font_path": "/usr/share/app/HeiseiKakuGothW5-SJ_wIcon.ltt", "value_a": 0, "value_b": 0, "separator_tabs": [1, 1, 1]},
+    {"alias": "FONT_KOREAN", "font_path": "/usr/share/app/MYingHeiC-KSX1001-SJ_wIcon.ltt", "value_a": 0, "value_b": 0, "separator_tabs": [2, 1, 1]},
+    {"alias": "FONT_S_CHINESE", "font_path": "/usr/share/app/MYingHeiC-GB18030-SJ_wIcon.ltt", "value_a": 0, "value_b": 0, "separator_tabs": [1, 1, 1]},
+    {"alias": "FONT_T_CHINESE", "font_path": "/usr/share/app/MYingHeiC-Big5-SJ_wIcon.ltt", "value_a": 0, "value_b": 0, "separator_tabs": [1, 2, 1]},
+    {"alias": "FONT_ICONS", "font_path": "/usr/share/app/Sony_DI_Icons.ttf", "value_a": 0, "value_b": 0, "separator_tabs": [2, 4, 1]}
+  ]
+}

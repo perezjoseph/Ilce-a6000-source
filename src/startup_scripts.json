@@ -1,0 +1,3710 @@
+{
+  "schema_version": 1,
+  "format": "startup_scripts",
+  "partition": 15,
+  "documents": [
+    {
+      "path": "bin/s_start_android.sh",
+      "inode": 8035,
+      "program": {
+        "interpreter": "/bin/sh",
+        "arguments": [],
+        "body": [
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "double",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "s_start_android_set.sh"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "assignment",
+            "name": "bk_dir",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "literal",
+                  "value": "/android/data/backup"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mount"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-t"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "tmpfs"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "tmpfs"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "cd"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "android"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "gzip"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-dc"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/usr/bin/ramdisk.img"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              },
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "busybox"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "cpio"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-idm"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mount"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-t"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "ext2"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-o"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "ro"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/dev/dnflasha16"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "system"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mount"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-t"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "vfat"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-o"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "dirsync,noatime,batch_sync,posix_attr,uid=1000,gid=1000,umask=0"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/dev/nflasha17"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "data"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                "  "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "assignment",
+            "name": "ret",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "status"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "if",
+            "condition": {
+              "kind": "integer_equal",
+              "left": {
+                "quote": "bare",
+                "parts": [
+                  {
+                    "kind": "variable",
+                    "name": "ret"
+                  }
+                ]
+              },
+              "right": {
+                "quote": "bare",
+                "parts": [
+                  {
+                    "kind": "literal",
+                    "value": "0"
+                  }
+                ]
+              }
+            },
+            "then": [
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "mkdir"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "-p"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "chmod"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "777"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "blank",
+                "whitespace": "    "
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "/usr/bin/chk_bkfile.elf"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "assignment",
+                "name": "ret",
+                "value": {
+                  "quote": "bare",
+                  "parts": [
+                    {
+                      "kind": "status"
+                    }
+                  ]
+                },
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "if",
+                "condition": {
+                  "kind": "integer_equal",
+                  "left": {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "variable",
+                        "name": "ret"
+                      }
+                    ]
+                  },
+                  "right": {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "0"
+                      }
+                    ]
+                  }
+                },
+                "then": [
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "echo"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "double",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "bk.bak not found"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mkdir"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/data"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "if",
+                    "condition": {
+                      "kind": "file_absent",
+                      "path": {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          },
+                          {
+                            "kind": "literal",
+                            "value": "/data.img"
+                          }
+                        ]
+                      }
+                    },
+                    "then": [
+                      {
+                        "kind": "command",
+                        "stages": [
+                          {
+                            "environment": [],
+                            "arguments": [
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "dd"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "if=/dev/zero"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "of="
+                                  },
+                                  {
+                                    "kind": "variable",
+                                    "name": "bk_dir"
+                                  },
+                                  {
+                                    "kind": "literal",
+                                    "value": "/data.img"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "bs=1024k"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "count=1"
+                                  }
+                                ]
+                              }
+                            ],
+                            "stdout": null
+                          }
+                        ],
+                        "background": false,
+                        "layout": {
+                          "indent": "\t    ",
+                          "gaps": [
+                            " ",
+                            " ",
+                            " ",
+                            " "
+                          ],
+                          "trailing": ""
+                        }
+                      }
+                    ],
+                    "else": null,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        "",
+                        " "
+                      ],
+                      "trailing": ""
+                    },
+                    "else_layout": null,
+                    "fi_layout": {
+                      "indent": "\t",
+                      "gaps": [],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mke2fs"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-F"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-N"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "1024"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-m"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "0"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/data.img"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "dd"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "if="
+                              },
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/data.img"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "of=/dev/ram8"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "bs=1024K"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "count=1"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mount"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-o"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "dirsync,sync"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "/dev/ram8"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/data"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "chmod"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "777"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/data"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "rm"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-f"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/data.img"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "blank",
+                    "whitespace": "\t"
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mkdir"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/system"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "if",
+                    "condition": {
+                      "kind": "file_absent",
+                      "path": {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          },
+                          {
+                            "kind": "literal",
+                            "value": "/sys.img"
+                          }
+                        ]
+                      }
+                    },
+                    "then": [
+                      {
+                        "kind": "command",
+                        "stages": [
+                          {
+                            "environment": [],
+                            "arguments": [
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "dd"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "if=/dev/zero"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "of="
+                                  },
+                                  {
+                                    "kind": "variable",
+                                    "name": "bk_dir"
+                                  },
+                                  {
+                                    "kind": "literal",
+                                    "value": "/sys.img"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "bs=256k"
+                                  }
+                                ]
+                              },
+                              {
+                                "quote": "bare",
+                                "parts": [
+                                  {
+                                    "kind": "literal",
+                                    "value": "count=1"
+                                  }
+                                ]
+                              }
+                            ],
+                            "stdout": null
+                          }
+                        ],
+                        "background": false,
+                        "layout": {
+                          "indent": "\t    ",
+                          "gaps": [
+                            " ",
+                            " ",
+                            " ",
+                            " "
+                          ],
+                          "trailing": ""
+                        }
+                      }
+                    ],
+                    "else": null,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        "",
+                        " "
+                      ],
+                      "trailing": ""
+                    },
+                    "else_layout": null,
+                    "fi_layout": {
+                      "indent": "\t",
+                      "gaps": [],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mke2fs"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-F"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-N"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "256"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-m"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "0"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/sys.img"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "dd"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "if="
+                              },
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/sys.img"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "of=/dev/ram9"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "bs=256K"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "count=1"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "mount"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-o"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "dirsync,sync"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "/dev/ram9"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/system"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " ",
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "chmod"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "777"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "data/system"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  },
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "rm"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "-f"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "variable",
+                                "name": "bk_dir"
+                              },
+                              {
+                                "kind": "literal",
+                                "value": "/sys.img"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " ",
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  }
+                ],
+                "else": [
+                  {
+                    "kind": "command",
+                    "stages": [
+                      {
+                        "environment": [],
+                        "arguments": [
+                          {
+                            "quote": "bare",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "echo"
+                              }
+                            ]
+                          },
+                          {
+                            "quote": "double",
+                            "parts": [
+                              {
+                                "kind": "literal",
+                                "value": "bk.bak found!"
+                              }
+                            ]
+                          }
+                        ],
+                        "stdout": null
+                      }
+                    ],
+                    "background": false,
+                    "layout": {
+                      "indent": "\t",
+                      "gaps": [
+                        " "
+                      ],
+                      "trailing": ""
+                    }
+                  }
+                ],
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " ",
+                    " ",
+                    " ",
+                    " ",
+                    "",
+                    " "
+                  ],
+                  "trailing": ""
+                },
+                "else_layout": {
+                  "indent": "    ",
+                  "gaps": [],
+                  "trailing": ""
+                },
+                "fi_layout": {
+                  "indent": "    ",
+                  "gaps": [],
+                  "trailing": ""
+                }
+              }
+            ],
+            "else": [
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "mount"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "-t"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "ext2"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "/dev/nflasha17"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "data"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "",
+                  "gaps": [
+                    " ",
+                    " ",
+                    " ",
+                    "  "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "mkdir"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "-p"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "",
+                  "gaps": [
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "chmod"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "777"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "bk_dir"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "",
+                  "gaps": [
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              }
+            ],
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                "",
+                " "
+              ],
+              "trailing": ""
+            },
+            "else_layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            },
+            "fi_layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "cd"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/usr/kmod/usbg_adb.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "double",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "Starting Android..."
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "rm"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-f"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android/tmp/"
+                      },
+                      {
+                        "kind": "glob"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "umask"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "000"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "comment",
+            "indent": "",
+            "text": "mkdir -p /android/system/cgroup\t# create when \"make firm\""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mount"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-t"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "tmpfs"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "cgroup_root"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android/system/cgroup"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mkdir"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android/system/cgroup/memory"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mount"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-t"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "cgroup"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-omemory"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "none"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android/system/cgroup/memory"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "mkdir"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android/system/cgroup/memory/android"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "113M"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": {
+                  "quote": "bare",
+                  "parts": [
+                    {
+                      "kind": "literal",
+                      "value": "/android/system/cgroup/memory/android/memory.limit_in_bytes"
+                    }
+                  ]
+                }
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "pid"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": {
+                  "quote": "bare",
+                  "parts": [
+                    {
+                      "kind": "literal",
+                      "value": "/android/system/cgroup/memory/android/tasks"
+                    }
+                  ]
+                }
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/bin/busybox"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "taskset"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "0x00000008"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/bin/busybox"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "chroot"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/android"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/init"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": true,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          }
+        ]
+      },
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true,
+        "shebang_gaps": []
+      }
+    },
+    {
+      "path": "bin/swap_prepare.sh",
+      "inode": 8019,
+      "program": {
+        "interpreter": "/bin/sh",
+        "arguments": [],
+        "body": [
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "assignment",
+            "name": "PROC_SWAP",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "literal",
+                  "value": "/proc/ssboot/swapfile"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "assignment",
+            "name": "SWAP_FILE",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "literal",
+                  "value": "/dev/nflasha8"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "assignment",
+            "name": "PART_DIR",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "literal",
+                  "value": "/sys/block/nflasha0/nflasha0p8"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "assignment",
+            "name": "MAX_KB",
+            "value": {
+              "quote": "bare",
+              "parts": [
+                {
+                  "kind": "literal",
+                  "value": "60000"
+                }
+              ]
+            },
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "if",
+            "condition": {
+              "kind": "directory_exists",
+              "path": {
+                "quote": "double",
+                "parts": [
+                  {
+                    "kind": "variable",
+                    "name": "PART_DIR"
+                  }
+                ]
+              }
+            },
+            "then": [
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "double",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "SwapPartition Found !"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "blank",
+                "whitespace": ""
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "/dev/compswap"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": {
+                      "quote": "bare",
+                      "parts": [
+                        {
+                          "kind": "variable",
+                          "name": "PROC_SWAP"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "SWAP_FILE"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": {
+                      "quote": "bare",
+                      "parts": [
+                        {
+                          "kind": "literal",
+                          "value": "/sys/block/compswap0/backing_file"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "variable",
+                            "name": "MAX_KB"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": {
+                      "quote": "bare",
+                      "parts": [
+                        {
+                          "kind": "literal",
+                          "value": "/sys/block/compswap0/disksize_kb"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": {
+                      "quote": "bare",
+                      "parts": [
+                        {
+                          "kind": "literal",
+                          "value": "/sys/block/compswap0/init"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " ",
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "blank",
+                "whitespace": ""
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "double",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "SwapPartition Prepare Done (compswap) !"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "exit"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "0"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              }
+            ],
+            "else": [
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "echo"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "double",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "SwapPartition("
+                          },
+                          {
+                            "kind": "variable",
+                            "name": "SWAP_FILE"
+                          },
+                          {
+                            "kind": "literal",
+                            "value": ") Not Found."
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              },
+              {
+                "kind": "command",
+                "stages": [
+                  {
+                    "environment": [],
+                    "arguments": [
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "exit"
+                          }
+                        ]
+                      },
+                      {
+                        "quote": "bare",
+                        "parts": [
+                          {
+                            "kind": "literal",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ],
+                    "stdout": null
+                  }
+                ],
+                "background": false,
+                "layout": {
+                  "indent": "    ",
+                  "gaps": [
+                    " "
+                  ],
+                  "trailing": ""
+                }
+              }
+            ],
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                "",
+                " "
+              ],
+              "trailing": ""
+            },
+            "else_layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            },
+            "fi_layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          }
+        ]
+      },
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true,
+        "shebang_gaps": []
+      }
+    },
+    {
+      "path": "bin/usb_insmod.sh",
+      "inode": 8034,
+      "program": {
+        "interpreter": "/bin/sh",
+        "arguments": [],
+        "body": [
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_event.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_scd.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/ups.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_otgcore.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_gadgetcore.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_portMonitor.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usbg_sen.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "insmod"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/kmod/usb_extcmd.ko"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          }
+        ]
+      },
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true,
+        "shebang_gaps": []
+      }
+    },
+    {
+      "path": "bin/WebApiLauncher.sh",
+      "inode": 8036,
+      "program": {
+        "interpreter": "/bin/sh",
+        "arguments": [],
+        "body": [
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "double",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "busybox killall orb-server"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "busybox"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "killall"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "orb-server"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "double",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "Starting orb-server!"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [
+                  {
+                    "name": "LD_LIBRARY_PATH",
+                    "value": {
+                      "quote": "bare",
+                      "parts": [
+                        {
+                          "kind": "literal",
+                          "value": "/usr/glib"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "orb-server"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-f"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/usr/share/network/remotecontrol"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-p"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "10000"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-D"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "-1"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": true,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "echo"
+                      }
+                    ]
+                  },
+                  {
+                    "quote": "double",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "... Started!"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [
+                " "
+              ],
+              "trailing": ""
+            }
+          }
+        ]
+      },
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true,
+        "shebang_gaps": []
+      }
+    },
+    {
+      "path": "bin/network.sh",
+      "inode": 8038,
+      "program": {
+        "interpreter": "/bin/sh",
+        "arguments": [],
+        "body": [
+          {
+            "kind": "blank",
+            "whitespace": ""
+          },
+          {
+            "kind": "command",
+            "stages": [
+              {
+                "environment": [],
+                "arguments": [
+                  {
+                    "quote": "bare",
+                    "parts": [
+                      {
+                        "kind": "literal",
+                        "value": "/usr/bin/WS_SubProcess.elf"
+                      }
+                    ]
+                  }
+                ],
+                "stdout": null
+              }
+            ],
+            "background": false,
+            "layout": {
+              "indent": "",
+              "gaps": [],
+              "trailing": ""
+            }
+          },
+          {
+            "kind": "blank",
+            "whitespace": ""
+          }
+        ]
+      },
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true,
+        "shebang_gaps": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "format": "android_auxiliary_xml",
+  "partition": 16,
+  "comment_blocks": {
+    "android_2008_license": [
+      " Copyright (C) 2008 The Android Open Source Project",
+      "",
+      "     Licensed under the Apache License, Version 2.0 (the \"License\");",
+      "     you may not use this file except in compliance with the License.",
+      "     You may obtain a copy of the License at",
+      "  ",
+      "          http://www.apache.org/licenses/LICENSE-2.0",
+      "  ",
+      "     Unless required by applicable law or agreed to in writing, software",
+      "     distributed under the License is distributed on an \"AS IS\" BASIS,",
+      "     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+      "     See the License for the specific language governing permissions and",
+      "     limitations under the License.",
+      ""
+    ],
+    "emulator_apns": [
+      " This file contains fake APNs that are necessary for the emulator",
+      "     to talk to the network.  It should only be installed for SDK builds.",
+      "",
+      "     This file is not installed by the local Android.mk, it's installed using",
+      "     a PRODUCT_COPY_FILES line in the sdk section of the toplevel Makefile.",
+      ""
+    ],
+    "empty_proxy": [
+      " use empty string to specify no proxy or port "
+    ],
+    "version_agreement": [
+      " This version must agree with that in apps/common/res/apns.xml "
+    ]
+  },
+  "serialization_profiles": {
+    "location_lf": {
+      "kind": "library_registration",
+      "line_ending": "lf",
+      "root_blank_lines": 1,
+      "final_newline": true,
+      "element_indent": 4,
+      "attribute_indent": 12,
+      "space_before_close": true
+    },
+    "apns_lf": {
+      "kind": "apn_configuration",
+      "line_ending": "lf",
+      "root_blank_lines": 0,
+      "final_newline": true,
+      "element_indent": 4,
+      "attribute_indent": 8,
+      "close_indent": 4,
+      "record_blank_lines": 0
+    }
+  },
+  "documents": [
+    {
+      "kind": "library_registration",
+      "path": "etc/permissions/com.android.location.provider.xml",
+      "inode": 39049,
+      "profile": "location_lf",
+      "preamble": [
+        {
+          "comment": "android_2008_license",
+          "blank_lines_before": 0
+        }
+      ],
+      "library": {
+        "name": "com.android.location.provider",
+        "jar": "/system/framework/com.android.location.provider.jar"
+      }
+    },
+    {
+      "kind": "apn_configuration",
+      "path": "etc/apns-conf.xml",
+      "inode": 39064,
+      "profile": "apns_lf",
+      "preamble": [
+        {
+          "comment": "android_2008_license",
+          "blank_lines_before": 0
+        },
+        {
+          "comment": "emulator_apns",
+          "blank_lines_before": 1
+        },
+        {
+          "comment": "empty_proxy",
+          "blank_lines_before": 1
+        },
+        {
+          "comment": "version_agreement",
+          "blank_lines_before": 0
+        }
+      ],
+      "version": "6",
+      "access_points": [
+        {
+          "carrier": "Android",
+          "mcc": "310",
+          "mnc": "995",
+          "apn": "internet",
+          "user": "*",
+          "server": "*",
+          "password": "*",
+          "mmsc": "null"
+        },
+        {
+          "carrier": "TelKila",
+          "mcc": "310",
+          "mnc": "260",
+          "apn": "internet",
+          "user": "*",
+          "server": "*",
+          "password": "*",
+          "mmsc": "null"
+        }
+      ]
+    }
+  ]
+}

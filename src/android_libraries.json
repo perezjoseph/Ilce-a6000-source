@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "format": "android_shared_library_registration",
+  "partition": 16,
+  "serialization_profiles": {
+    "lf_tabs": {
+      "line_ending": "lf",
+      "library_indent": "\t",
+      "file_indent": "\t\t",
+      "space_before_close": false
+    },
+    "lf_spaces": {
+      "line_ending": "lf",
+      "library_indent": "    ",
+      "file_indent": "            ",
+      "space_before_close": true
+    },
+    "lf_spaces_compact_close": {
+      "line_ending": "lf",
+      "library_indent": "    ",
+      "file_indent": "            ",
+      "space_before_close": false
+    },
+    "crlf_spaces": {
+      "line_ending": "crlf",
+      "library_indent": "    ",
+      "file_indent": "            ",
+      "space_before_close": true
+    }
+  },
+  "libraries": [
+    {
+      "path": "etc/permissions/androidsystemstateservice.xml",
+      "name": "com.sony.jp.androidsystemstateservice",
+      "jar": "/system/framework/androidsystemstateservice.jar",
+      "profile": "lf_spaces_compact_close"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.database_library.xml",
+      "name": "com.sony.scalar.database_library",
+      "jar": "/system/framework/com.sony.scalar.database_library.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.hardware.avio.DisplayManager.xml",
+      "name": "com.sony.scalar.hardware.avio.DisplayManager",
+      "jar": "/system/framework/com.sony.scalar.hardware.avio.DisplayManager.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.hardware.avio.cec.xml",
+      "name": "com.sony.scalar.hardware.avio.cec",
+      "jar": "/system/framework/com.sony.scalar.hardware.avio.cec.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.hardware.indicator.light.xml",
+      "name": "com.sony.scalar.hardware.indicator.light",
+      "jar": "/system/framework/com.sony.scalar.hardware.indicator.light.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.stillPlay.xml",
+      "name": "com.sony.scalar.stillPlay",
+      "jar": "/system/framework/com.sony.scalar.stillPlay.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysnetutil.ScalarWifiInfo.xml",
+      "name": "com.sony.scalar.sysnetutil.ScalarWifiInfo",
+      "jar": "/system/framework/com.sony.scalar.sysnetutil.ScalarWifiInfo.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.Property.xml",
+      "name": "com.sony.scalar.sysutil.Property",
+      "jar": "/system/framework/com.sony.scalar.sysutil.Property.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.ScalarInput.xml",
+      "name": "com.sony.scalar.sysutil.ScalarInput",
+      "jar": "/system/framework/com.sony.scalar.sysutil.ScalarInput.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.TimeUtil.xml",
+      "name": "com.sony.scalar.sysutil.TimeUtil",
+      "jar": "/system/framework/com.sony.scalar.sysutil.TimeUtil.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.Caution.xml",
+      "name": "com.sony.scalar.sysutil.didep.Caution",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.Caution.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.Gpelibrary.xml",
+      "name": "com.sony.scalar.sysutil.didep.Gpelibrary",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.Gpelibrary.jar",
+      "profile": "crlf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.Kikilog.xml",
+      "name": "com.sony.scalar.sysutil.didep.Kikilog",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.Kikilog.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.ScalarSystemManager.xml",
+      "name": "com.sony.scalar.sysutil.didep.ScalarSystemManager",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.ScalarSystemManager.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.Settings.xml",
+      "name": "com.sony.scalar.sysutil.didep.Settings",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.Settings.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/com.sony.scalar.sysutil.didep.Status.xml",
+      "name": "com.sony.scalar.sysutil.didep.Status",
+      "jar": "/system/framework/com.sony.scalar.sysutil.didep.Status.jar",
+      "profile": "lf_spaces"
+    },
+    {
+      "path": "etc/permissions/snscboottime.xml",
+      "name": "com.sony.jp.snscboottime",
+      "jar": "/system/framework/snscboottime.jar",
+      "profile": "lf_spaces_compact_close"
+    },
+    {
+      "path": "etc/permissions/sony.cameraex.xml",
+      "name": "sony.cameraex",
+      "jar": "/system/framework/sony.cameraex.jar",
+      "profile": "lf_tabs"
+    }
+  ]
+}
