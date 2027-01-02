@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "format": "avsystemsound_beep_catalog",
+  "target": {
+    "partition": 15,
+    "path": "share/avsystemsound/beeplist.txt"
+  },
+  "title": "DSLR E-Mount",
+  "base_directory": "/usr/share/avsystemsound/",
+  "serialization": {
+    "line_ending": "lf",
+    "tab_width": 4,
+    "column_starts": [
+      0,
+      28,
+      36,
+      44,
+      84,
+      96,
+      100
+    ],
+    "id_width": 4,
+    "id_hex_case": "upper",
+    "comment_width": 57
+  },
+  "records": [
+    {
+      "name": "BEEP_ID_STARTUP",
+      "id": 0,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 1,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_KA",
+      "id": 1,
+      "memory_type": "PIN",
+      "file": "Dslr_Emnt_Shutter_Ka.bin",
+      "resource_access": "AA_RT",
+      "priority": 6,
+      "kind_id": 1
+    },
+    {
+      "name": "BEEP_ID_SHA",
+      "id": 2,
+      "memory_type": "PIN",
+      "file": "Dslr_Emnt_Shutter_Sha.bin",
+      "resource_access": "AA_RT",
+      "priority": 6,
+      "kind_id": 2
+    },
+    {
+      "name": "BEEP_ID_KASHA",
+      "id": 3,
+      "memory_type": "PIN",
+      "file": "Dslr_Emnt_10FPS_Kasha.bin",
+      "resource_access": "AA_RT",
+      "priority": 6,
+      "kind_id": 3
+    },
+    {
+      "name": "BEEP_ID_FORCUSLOCK",
+      "id": 4,
+      "memory_type": "PIN",
+      "file": "Dslr_Emnt_FocusLock.bin",
+      "resource_access": "AA_RT",
+      "priority": 3,
+      "kind_id": 4
+    },
+    {
+      "name": "BEEP_ID_RECSTART",
+      "id": 5,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Rec_Start.bin",
+      "resource_access": "AA_FIFO",
+      "priority": 5,
+      "kind_id": 5
+    },
+    {
+      "name": "BEEP_ID_RECSTOP",
+      "id": 6,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Rec_Stop.bin",
+      "resource_access": "AA_FIFO",
+      "priority": 5,
+      "kind_id": 6
+    },
+    {
+      "name": "BEEP_ID_CAUTION",
+      "id": 7,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Caution.bin",
+      "resource_access": "AA_RT",
+      "priority": 5,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_SELECT",
+      "id": 8,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Select.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MOVE_DOWN",
+      "id": 9,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Move_Down.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MOVE_UP",
+      "id": 10,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Move_Up.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MOVE_LEFT",
+      "id": 11,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MOVE_RIGHT",
+      "id": 12,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_SELFTIMER",
+      "id": 13,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_SelfTimer_RemoteRelease.bin",
+      "resource_access": "AA_RT",
+      "priority": 4,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MENU_ON",
+      "id": 14,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Menu_Open.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MENU_OFF",
+      "id": 15,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Menu_Close.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_OPTION_ON",
+      "id": 16,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Menu_Open_Option_On.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_OPTION_OFF",
+      "id": 17,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Menu_Close_Option_Off.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_JET_TOUCH",
+      "id": 18,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_JET_SENT",
+      "id": 19,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_JET_ERROR",
+      "id": 20,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_GESTURE",
+      "id": 21,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_AIR_ZOOM",
+      "id": 22,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_AIR_FOCUS",
+      "id": 23,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_TAP",
+      "id": 24,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Touch.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_MEDIA_CHANGE",
+      "id": 25,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_HELP_ON",
+      "id": 26,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_HELP_OFF",
+      "id": 27,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_SWITCH_MODE",
+      "id": 28,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Select_SwitchMode.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_DISABLE",
+      "id": 29,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_EVENT_ANIME_1LINE",
+      "id": 30,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_EVENT_ANIME_2LINE",
+      "id": 31,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_EVENT_ANIME_3LINE",
+      "id": 32,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_EVENT_ANIME_4LINE",
+      "id": 33,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_PULL_DOWN_ON",
+      "id": 34,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_PULL_DOWN_OFF",
+      "id": 35,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_SCROLL",
+      "id": 36,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_HOLD_ENTER",
+      "id": 37,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_BACK_CANCEL",
+      "id": 38,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Back_Cancel.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_BACK_CANCEL_TP",
+      "id": 39,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Back_Cancel.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_ON",
+      "id": 40,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_On.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_OFF",
+      "id": 41,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_T_Off.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_WHEEL_UP",
+      "id": 42,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Move_Up_Wheel_Up.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_WHEEL_DOWN",
+      "id": 43,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_Move_Down_Wheel_Down.bin",
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_SELFTIMER_2SEC",
+      "id": 44,
+      "memory_type": "APP",
+      "file": "Dslr_Emnt_SelfTimer_2sec.bin",
+      "resource_access": "AA_RT",
+      "priority": 4,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_CLEANING",
+      "id": 45,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_RING_CW",
+      "id": 46,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    },
+    {
+      "name": "BEEP_ID_RING_CCW",
+      "id": 47,
+      "memory_type": "APP",
+      "file": null,
+      "resource_access": "AA_RT",
+      "priority": 2,
+      "kind_id": 0
+    }
+  ]
+}

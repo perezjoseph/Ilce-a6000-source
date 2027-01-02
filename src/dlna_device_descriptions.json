@@ -1,0 +1,235 @@
+{
+  "base": {
+    "device_type": "urn:schemas-upnp-org:device:MediaServer:1",
+    "dlna_document": "DMS-1.50",
+    "friendly_name": "SonyDigitalMediaServer",
+    "manufacturer": "Sony Corporation",
+    "manufacturer_url": "http://www.sony.com/",
+    "model_description": "SonyDigitalMediaServer",
+    "model_name": "SonyImagingDevice",
+    "model_url": "http://www.sony.net/",
+    "udn": "uuid:00000000-0000-0000-0000-000000000000"
+  },
+  "documents": [
+    {
+      "extensions": [
+        {
+          "kind": "standard_cds",
+          "value": "5.0"
+        },
+        {
+          "kind": "photo_root",
+          "value": "PhotoRoot"
+        }
+      ],
+      "inode": 71942,
+      "path": "share/network/dlna/DmsDesc.xml",
+      "profile": "public",
+      "services": [
+        "cds",
+        "cms"
+      ]
+    },
+    {
+      "extensions": [],
+      "inode": 71934,
+      "path": "share/network/dlna/DmsDescInternal.xml",
+      "profile": "internal",
+      "services": [
+        "cds",
+        "cms"
+      ]
+    },
+    {
+      "extensions": [
+        {
+          "kind": "standard_cds",
+          "value": "5.0"
+        },
+        {
+          "kind": "photo_root",
+          "value": "PhotoRoot"
+        }
+      ],
+      "inode": 71938,
+      "path": "share/network/dlna/DmsDescPush.xml",
+      "profile": "public",
+      "services": [
+        "cds",
+        "cms",
+        "push"
+      ]
+    },
+    {
+      "extensions": [],
+      "inode": 71943,
+      "path": "share/network/dlna/DmsDescPushInternal.xml",
+      "profile": "internal",
+      "services": [
+        "cds",
+        "cms",
+        "push"
+      ]
+    },
+    {
+      "extensions": [
+        {
+          "kind": "standard_cds",
+          "value": "5.0"
+        },
+        {
+          "kind": "video_root",
+          "value": "VideoRoot"
+        }
+      ],
+      "inode": 71945,
+      "path": "share/network/dlna/DmsDescVideoRoot.xml",
+      "profile": "public",
+      "services": [
+        "cds",
+        "cms"
+      ]
+    },
+    {
+      "extensions": [
+        {
+          "imaging_device": {
+            "default_function": "RemoteShooting",
+            "live_view_url": "http://10.0.0.1:60152/liveview.JPG?%211234%21http%2dget%3a%2a%3aimage%2fjpeg%3a%2a%21%21%21%21%21"
+          },
+          "kind": "scalar_web_api",
+          "services": [
+            {
+              "access_type": "",
+              "action_list_url": "http://10.0.0.1:10000/sony",
+              "service_type": "camera"
+            },
+            {
+              "access_type": "",
+              "action_list_url": "http://10.0.0.1:10000/sony",
+              "service_type": "guide"
+            },
+            {
+              "access_type": "",
+              "action_list_url": "http://10.0.0.1:10000/sony",
+              "service_type": "system"
+            }
+          ],
+          "version": "1.0"
+        }
+      ],
+      "inode": 71939,
+      "path": "share/network/dlna/DmsRmtDesc.xml",
+      "profile": "public",
+      "services": [
+        "cds",
+        "cms",
+        "scalar"
+      ]
+    }
+  ],
+  "format": "dlna_device_descriptions",
+  "icons": [
+    {
+      "depth": 24,
+      "height": 48,
+      "mimetype": "image/jpeg",
+      "url": "/DLNA_camera_48.jpg",
+      "width": 48
+    },
+    {
+      "depth": 24,
+      "height": 120,
+      "mimetype": "image/jpeg",
+      "url": "/DLNA_camera_120.jpg",
+      "width": 120
+    },
+    {
+      "depth": 24,
+      "height": 48,
+      "mimetype": "image/png",
+      "url": "/DLNA_camera_48.png",
+      "width": 48
+    },
+    {
+      "depth": 24,
+      "height": 120,
+      "mimetype": "image/png",
+      "url": "/DLNA_camera_120.png",
+      "width": 120
+    }
+  ],
+  "namespaces": [
+    {
+      "prefix": "",
+      "uri": "urn:schemas-upnp-org:device-1-0"
+    },
+    {
+      "prefix": "dlna",
+      "uri": "urn:schemas-dlna-org:device-1-0"
+    },
+    {
+      "prefix": "av",
+      "uri": "urn:schemas-sony-com:av"
+    }
+  ],
+  "partition": 15,
+  "schema_version": 1,
+  "serialization": {
+    "encoding": "utf-8",
+    "final_newline": true,
+    "indent": "  ",
+    "line_ending": "crlf",
+    "profiles": {
+      "internal": {
+        "repeat_dlna_namespace": false,
+        "repeat_scalar_namespace": false,
+        "root_trailing_spaces": 1,
+        "scalar_access_empty_form": "spaced_self_closing",
+        "space_before_close": true
+      },
+      "public": {
+        "repeat_dlna_namespace": true,
+        "repeat_scalar_namespace": true,
+        "root_trailing_spaces": 0,
+        "scalar_access_empty_form": "spaced_self_closing",
+        "space_before_close": false
+      }
+    },
+    "xml_version": "1.0"
+  },
+  "services": {
+    "cds": {
+      "control_url": "/upnp/control/ContentDirectory",
+      "event_sub_url": "/upnp/event/ContentDirectory",
+      "scpd_url": "/CdsDesc.xml",
+      "service_id": "urn:upnp-org:serviceId:ContentDirectory",
+      "service_type": "urn:schemas-upnp-org:service:ContentDirectory:1"
+    },
+    "cms": {
+      "control_url": "/upnp/control/ConnectionManager",
+      "event_sub_url": "/upnp/event/ConnectionManager",
+      "scpd_url": "/CmsDesc.xml",
+      "service_id": "urn:upnp-org:serviceId:ConnectionManager",
+      "service_type": "urn:schemas-upnp-org:service:ConnectionManager:1"
+    },
+    "push": {
+      "control_url": "/upnp/control/XPushList",
+      "event_sub_url": "/upnp/event/XPushList",
+      "scpd_url": "/XPlsDesc.xml",
+      "service_id": "urn:sony-com:serviceId:XPushList",
+      "service_type": "urn:schemas-sony-com:service:XPushList:1"
+    },
+    "scalar": {
+      "control_url": "",
+      "event_sub_url": "",
+      "scpd_url": "/ScalarWebApiDesc.xml",
+      "service_id": "urn:schemas-sony-com:serviceId:ScalarWebAPI",
+      "service_type": "urn:schemas-sony-com:service:ScalarWebAPI:1"
+    }
+  },
+  "specification_version": {
+    "major": 1,
+    "minor": 0
+  }
+}

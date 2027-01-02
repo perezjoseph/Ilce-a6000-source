@@ -1,0 +1,5479 @@
+{
+  "schema_version": 1,
+  "format": "speech_parameters",
+  "partition": 16,
+  "documents": [
+    {
+      "path": "usr/srec/config/en.us/baseline.par",
+      "inode": 15701,
+      "records": [
+        {
+          "kind": "comment",
+          "text": " this is the telematics grammar test, grammar is fixed",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " default models",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic_f.swimdl",
+              "models/generic_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.arbfile",
+          "value": {
+            "kind": "token",
+            "value": "models/generic.swiarb"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.tcp",
+          "value": {
+            "kind": "token",
+            "value": "CMDLINE.TCPFILE"
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda",
+          "value": {
+            "kind": "token",
+            "value": "models/generic11.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles11",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic11_f.swimdl",
+              "models/generic11_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles8",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic8_f.swimdl",
+              "models/generic8_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda11",
+          "value": {
+            "kind": "token",
+            "value": "models/generic11.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda8",
+          "value": {
+            "kind": "token",
+            "value": "models/generic8.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.vocabulary",
+          "value": {
+            "kind": "token",
+            "value": "dictionary/large.ok"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.datapath",
+          "value": {
+            "kind": "token",
+            "value": "\\\\silicon2\\D\\\\visteon_en_us\\\\train\\\\wave"
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.results",
+          "value": {
+            "kind": "token",
+            "value": "recog4.res"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.use_image",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.detail_res",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "\t ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff",
+          "value": {
+            "kind": "integer",
+            "value": 25
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " beginning of speech detection stuff",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff_min",
+          "value": {
+            "kind": "integer",
+            "value": 4
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.silence_duration_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.end_of_utterance_hold_off_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " 1 means yes do start-pointing",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.gatedmode",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.DataCaptureDirectory",
+          "value": {
+            "kind": "token",
+            "value": "logs"
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " OSI Log levels (bit set indicates level is ON)",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " 0 no logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 0 -> BASIC logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 1 -> AUDIO waveform logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 2 -> ADD WORD logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " e.g. value is 3 = BASIC+AUDIO logging, no ADDWORD",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.osi_log_level",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.utterance_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.ParVersion",
+          "value": {
+            "kind": "decimal",
+            "value": "1.0"
+          },
+          "layout": {
+            "before_equals": "         \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.useCREClogger",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 36
+          },
+          "layout": {
+            "before_equals": "     \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.skip",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.stay",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.durscale",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "  \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.minvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.maxvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.frame_period",
+          "value": {
+            "kind": "integer",
+            "value": 20
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.load_models",
+          "value": {
+            "kind": "token",
+            "value": "non_generic"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.mel_dim",
+          "value": {
+            "kind": "integer",
+            "value": 12
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.samplerate",
+          "value": {
+            "kind": "integer",
+            "value": 11025
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.premel",
+          "value": {
+            "kind": "decimal",
+            "value": "0.9"
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.lowcut",
+          "value": {
+            "kind": "integer",
+            "value": 125
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.highcut",
+          "value": {
+            "kind": "integer",
+            "value": 5500
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.window_factor",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.offset",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": "\t\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmel",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "               ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecayup",
+          "value": {
+            "kind": "decimal",
+            "value": "0.3"
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecaydown",
+          "value": {
+            "kind": "decimal",
+            "value": "0.7"
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.do_skip_even_frames",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              14,
+              45,
+              60,
+              70,
+              95,
+              115,
+              115,
+              135,
+              135,
+              155,
+              160,
+              180
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              42,
+              110,
+              105,
+              110,
+              140,
+              140,
+              150,
+              120,
+              150,
+              130,
+              140,
+              130
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              50,
+              150,
+              290,
+              320,
+              400,
+              500,
+              500,
+              600,
+              600,
+              700,
+              720,
+              750
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              4,
+              12,
+              22,
+              27,
+              32,
+              35,
+              35,
+              45,
+              45,
+              55,
+              57,
+              62
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_detect",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ambient_within",
+          "value": {
+            "kind": "integer",
+            "value": 7
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_above",
+          "value": {
+            "kind": "integer",
+            "value": 18
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.start_windback",
+          "value": {
+            "kind": "integer",
+            "value": 50
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.utterance_allowance",
+          "value": {
+            "kind": "integer",
+            "value": 40
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.forget_factor",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.sbindex",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 28
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.mix_score_scale",
+          "value": {
+            "kind": "decimal",
+            "value": "0.46"
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.imelda_scale",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_frames",
+          "value": {
+            "kind": "integer",
+            "value": 1000
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.eou_threshold",
+          "value": {
+            "kind": "integer",
+            "value": 120
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.optional_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 45
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.non_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 90
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " no endpointing!!",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.silenceDurationInFrames",
+          "value": {
+            "kind": "integer",
+            "value": 200
+          },
+          "layout": {
+            "before_equals": " \t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_arcs",
+          "value": {
+            "kind": "integer",
+            "value": 25000
+          },
+          "layout": {
+            "before_equals": "           ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_nodes",
+          "value": {
+            "kind": "integer",
+            "value": 14500
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_hmm_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_word_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 2000
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_altword_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsmnode_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.viterbi_prune_thresh",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.num_wordends_per_frame",
+          "value": {
+            "kind": "integer",
+            "value": 10
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_model_states",
+          "value": {
+            "kind": "integer",
+            "value": 3600
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "# C:/users/dahan/esr/baseline/bin/srectestD.exe -parfile ./expr_large.par -grammar recog_nm/namesnnumsSC_dyn,addWords=1000 ",
+          "indent": ""
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.003",
+              "-3.15",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.001",
+              "-2.21",
+              "0.2105"
+            ]
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0161",
+              "0.9",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": " "
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0141",
+              "1.5",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.002",
+              "0.4",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.02",
+              "-8.63",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0001",
+              "-4.5",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": "  ",
+            "separators": [
+              "   ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.000031",
+              "-1.67",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              " ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.33",
+              "-5.5",
+              "0.85"
+            ]
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.24",
+              "-3.59",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " for G2P module",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Available",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Data",
+          "value": {
+            "kind": "token",
+            "value": "g2p/en-US-ttp.data"
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        }
+      ],
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true
+      }
+    },
+    {
+      "path": "usr/srec/config/en.us/baseline11k.par",
+      "inode": 15700,
+      "records": [
+        {
+          "kind": "comment",
+          "text": " this is the telematics grammar test, grammar is fixed",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " default models",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic11_f.swimdl",
+              "models/generic11_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.arbfile",
+          "value": {
+            "kind": "token",
+            "value": "models/generic.swiarb"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.tcp",
+          "value": {
+            "kind": "token",
+            "value": "CMDLINE.TCPFILE"
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda",
+          "value": {
+            "kind": "token",
+            "value": "models/generic11.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles11",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic11_f.swimdl",
+              "models/generic11_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles8",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic8_f.swimdl",
+              "models/generic8_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda11",
+          "value": {
+            "kind": "token",
+            "value": "models/generic11.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda8",
+          "value": {
+            "kind": "token",
+            "value": "models/generic8.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.vocabulary",
+          "value": {
+            "kind": "token",
+            "value": "dictionary/cmu6plus.ok.zip"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "cmdline.vocabulary\t= dictionary/large.ok",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.datapath",
+          "value": {
+            "kind": "token",
+            "value": "\\\\silicon2\\D\\\\visteon_en_us\\\\train\\\\wave"
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.results",
+          "value": {
+            "kind": "token",
+            "value": "recog4.res"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.use_image",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.detail_res",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "\t ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff",
+          "value": {
+            "kind": "integer",
+            "value": 25
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " beginning of speech detection stuff",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff_min",
+          "value": {
+            "kind": "integer",
+            "value": 4
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " 1 means yes do start-pointing",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.gatedmode",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " level-based end of speech detection stuff",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.silence_duration_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.end_of_utterance_hold_off_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " logging",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.DataCaptureDirectory",
+          "value": {
+            "kind": "token",
+            "value": "logs"
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " OSI Log levels (bit set indicates level is ON)",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " 0 no logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 0 -> BASIC logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 1 -> AUDIO waveform logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 2 -> ADD WORD logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " e.g. value is 3 = BASIC+AUDIO logging, no ADDWORD",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.osi_log_level",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.utterance_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.ParVersion",
+          "value": {
+            "kind": "decimal",
+            "value": "1.0"
+          },
+          "layout": {
+            "before_equals": "         \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.useCREClogger",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 36
+          },
+          "layout": {
+            "before_equals": "     \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.skip",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.stay",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.durscale",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "  \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.minvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.maxvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.frame_period",
+          "value": {
+            "kind": "integer",
+            "value": 20
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.load_models",
+          "value": {
+            "kind": "token",
+            "value": "non_generic"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.mel_dim",
+          "value": {
+            "kind": "integer",
+            "value": 12
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.samplerate",
+          "value": {
+            "kind": "integer",
+            "value": 11025
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.premel",
+          "value": {
+            "kind": "decimal",
+            "value": "0.9"
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.lowcut",
+          "value": {
+            "kind": "integer",
+            "value": 125
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.highcut",
+          "value": {
+            "kind": "integer",
+            "value": 5500
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.window_factor",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.offset",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": "\t\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmel",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "               ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecayup",
+          "value": {
+            "kind": "decimal",
+            "value": "0.3"
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecaydown",
+          "value": {
+            "kind": "decimal",
+            "value": "0.7"
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.do_skip_even_frames",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              14,
+              45,
+              60,
+              70,
+              95,
+              115,
+              115,
+              135,
+              135,
+              155,
+              160,
+              180
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              42,
+              110,
+              105,
+              110,
+              140,
+              140,
+              150,
+              120,
+              150,
+              130,
+              140,
+              130
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              50,
+              150,
+              290,
+              320,
+              400,
+              500,
+              500,
+              600,
+              600,
+              700,
+              720,
+              750
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              4,
+              12,
+              22,
+              27,
+              32,
+              35,
+              35,
+              45,
+              45,
+              55,
+              57,
+              62
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " BOS detection",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_detect",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ambient_within",
+          "value": {
+            "kind": "integer",
+            "value": 7
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_above",
+          "value": {
+            "kind": "integer",
+            "value": 18
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.start_windback",
+          "value": {
+            "kind": "integer",
+            "value": 50
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.utterance_allowance",
+          "value": {
+            "kind": "integer",
+            "value": 40
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.forget_factor",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.sbindex",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.forget_factor2",
+          "value": {
+            "kind": "integer",
+            "value": 40
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.disable_after",
+          "value": {
+            "kind": "integer",
+            "value": 200
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.enable_after",
+          "value": {
+            "kind": "integer",
+            "value": 10
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 28
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.mix_score_scale",
+          "value": {
+            "kind": "decimal",
+            "value": "0.46"
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.imelda_scale",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " grammar based EOS detection params",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_frames",
+          "value": {
+            "kind": "integer",
+            "value": 1000
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.eou_threshold",
+          "value": {
+            "kind": "integer",
+            "value": 120
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.optional_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 45
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.non_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 90
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " for the recognition search",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_arcs",
+          "value": {
+            "kind": "integer",
+            "value": 25000
+          },
+          "layout": {
+            "before_equals": "           ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_nodes",
+          "value": {
+            "kind": "integer",
+            "value": 14500
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_hmm_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_word_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 2000
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_altword_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsmnode_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.viterbi_prune_thresh",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.num_wordends_per_frame",
+          "value": {
+            "kind": "integer",
+            "value": 10
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_model_states",
+          "value": {
+            "kind": "integer",
+            "value": 3600
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "# C:/users/dahan/esr/baseline/bin/srectestD.exe -parfile ./expr_large.par -grammar recog_nm/namesnnumsSC_dyn,addWords=1000 ",
+          "indent": ""
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.003",
+              "-3.15",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.001",
+              "-2.21",
+              "0.2105"
+            ]
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0161",
+              "0.9",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": " "
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0141",
+              "1.5",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.002",
+              "0.4",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.02",
+              "-8.63",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0001",
+              "-4.5",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": "  ",
+            "separators": [
+              "   ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.000031",
+              "-1.67",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              " ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.33",
+              "-5.5",
+              "0.85"
+            ]
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.24",
+              "-3.59",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " for G2P module",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Available",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Data",
+          "value": {
+            "kind": "token",
+            "value": "g2p/en-US-ttp.data"
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        }
+      ],
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true
+      }
+    },
+    {
+      "path": "usr/srec/config/en.us/baseline8k.par",
+      "inode": 15699,
+      "records": [
+        {
+          "kind": "comment",
+          "text": " this is the telematics grammar test, grammar is fixed",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " default models",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic8_f.swimdl",
+              "models/generic8_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.arbfile",
+          "value": {
+            "kind": "token",
+            "value": "models/generic.swiarb"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.tcp",
+          "value": {
+            "kind": "token",
+            "value": "CMDLINE.TCPFILE"
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda",
+          "value": {
+            "kind": "token",
+            "value": "models/generic8.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles11",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic11_f.swimdl",
+              "models/generic11_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.modelfiles8",
+          "value": {
+            "kind": "paths",
+            "values": [
+              "models/generic8_f.swimdl",
+              "models/generic8_m.swimdl"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [
+              " "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda11",
+          "value": {
+            "kind": "token",
+            "value": "models/generic11.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.lda8",
+          "value": {
+            "kind": "token",
+            "value": "models/generic8.lda"
+          },
+          "layout": {
+            "before_equals": "\t\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.vocabulary",
+          "value": {
+            "kind": "token",
+            "value": "dictionary/cmu6plus.ok.zip"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "cmdline.vocabulary\t= dictionary/large.ok",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.datapath",
+          "value": {
+            "kind": "token",
+            "value": "\\\\silicon2\\D\\\\visteon_en_us\\\\train\\\\wave"
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.results",
+          "value": {
+            "kind": "token",
+            "value": "recog4.res"
+          },
+          "layout": {
+            "before_equals": "\t     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.use_image",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.detail_res",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "\t ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff",
+          "value": {
+            "kind": "integer",
+            "value": 25
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " beginning of speech detection stuff",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.bgsniff_min",
+          "value": {
+            "kind": "integer",
+            "value": 4
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " 1 means yes do start-pointing",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.gatedmode",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " level-based end of speech detection stuff",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.silence_duration_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.end_of_utterance_hold_off_in_frames",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " logging",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "cmdline.DataCaptureDirectory",
+          "value": {
+            "kind": "token",
+            "value": "logs"
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " OSI Log levels (bit set indicates level is ON)",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " 0 no logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 0 -> BASIC logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 1 -> AUDIO waveform logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " BIT 2 -> ADD WORD logging",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": " e.g. value is 3 = BASIC+AUDIO logging, no ADDWORD",
+          "indent": ""
+        },
+        {
+          "kind": "comment",
+          "text": "",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.osi_log_level",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Recognizer.utterance_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.ParVersion",
+          "value": {
+            "kind": "decimal",
+            "value": "1.0"
+          },
+          "layout": {
+            "before_equals": "         \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.useCREClogger",
+          "value": {
+            "kind": "integer",
+            "value": 1
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 36
+          },
+          "layout": {
+            "before_equals": "     \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.skip",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.stay",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "      \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.durscale",
+          "value": {
+            "kind": "integer",
+            "value": 5
+          },
+          "layout": {
+            "before_equals": "  \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.minvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.maxvar",
+          "value": {
+            "kind": "integer",
+            "value": 2860
+          },
+          "layout": {
+            "before_equals": "    \t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.frame_period",
+          "value": {
+            "kind": "integer",
+            "value": 20
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Acoustic.load_models",
+          "value": {
+            "kind": "token",
+            "value": "non_generic"
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.mel_dim",
+          "value": {
+            "kind": "integer",
+            "value": 12
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.samplerate",
+          "value": {
+            "kind": "integer",
+            "value": 8000
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.premel",
+          "value": {
+            "kind": "decimal",
+            "value": "0.9"
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.lowcut",
+          "value": {
+            "kind": "integer",
+            "value": 125
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.highcut",
+          "value": {
+            "kind": "integer",
+            "value": 4000
+          },
+          "layout": {
+            "before_equals": "             ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.window_factor",
+          "value": {
+            "kind": "integer",
+            "value": 2
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.offset",
+          "value": {
+            "kind": "integer",
+            "value": 0
+          },
+          "layout": {
+            "before_equals": "\t\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmel",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "               ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecayup",
+          "value": {
+            "kind": "decimal",
+            "value": "0.3"
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.peakdecaydown",
+          "value": {
+            "kind": "decimal",
+            "value": "0.7"
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.do_skip_even_frames",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              14,
+              45,
+              60,
+              70,
+              95,
+              115,
+              115,
+              135,
+              135,
+              155,
+              160,
+              180
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.melB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              42,
+              110,
+              105,
+              110,
+              140,
+              140,
+              150,
+              120,
+              150,
+              130,
+              140,
+              130
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              50,
+              150,
+              290,
+              320,
+              400,
+              500,
+              500,
+              600,
+              600,
+              700,
+              720,
+              750
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.dmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelA",
+          "value": {
+            "kind": "integers",
+            "values": [
+              4,
+              12,
+              22,
+              27,
+              32,
+              35,
+              35,
+              45,
+              45,
+              55,
+              57,
+              62
+            ]
+          },
+          "layout": {
+            "before_equals": " \t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ddmelB",
+          "value": {
+            "kind": "integers",
+            "values": [
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127,
+              127
+            ]
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": " BOS detection",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_detect",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.ambient_within",
+          "value": {
+            "kind": "integer",
+            "value": 7
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.speech_above",
+          "value": {
+            "kind": "integer",
+            "value": 18
+          },
+          "layout": {
+            "before_equals": "\t  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.start_windback",
+          "value": {
+            "kind": "integer",
+            "value": 50
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.utterance_allowance",
+          "value": {
+            "kind": "integer",
+            "value": 40
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.forget_factor",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.sbindex",
+          "value": {
+            "kind": "integer",
+            "value": 100
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.forget_factor2",
+          "value": {
+            "kind": "integer",
+            "value": 40
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.disable_after",
+          "value": {
+            "kind": "integer",
+            "value": 200
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Frontend.swicms.inutt.enable_after",
+          "value": {
+            "kind": "integer",
+            "value": 10
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.dimen",
+          "value": {
+            "kind": "integer",
+            "value": 28
+          },
+          "layout": {
+            "before_equals": "              ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.mix_score_scale",
+          "value": {
+            "kind": "decimal",
+            "value": "0.46"
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Pattern.imelda_scale",
+          "value": {
+            "kind": "integer",
+            "value": 14
+          },
+          "layout": {
+            "before_equals": "\t",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " grammar based EOS detection params",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_frames",
+          "value": {
+            "kind": "integer",
+            "value": 1000
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.eou_threshold",
+          "value": {
+            "kind": "integer",
+            "value": 120
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 30
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.optional_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 45
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.non_terminal_timeout",
+          "value": {
+            "kind": "integer",
+            "value": 90
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": " ",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " for the recognition search",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_arcs",
+          "value": {
+            "kind": "integer",
+            "value": 25000
+          },
+          "layout": {
+            "before_equals": "           ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsm_nodes",
+          "value": {
+            "kind": "integer",
+            "value": 14500
+          },
+          "layout": {
+            "before_equals": "          ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_hmm_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "         ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_word_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 2000
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_altword_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": true,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_fsmnode_tokens",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.viterbi_prune_thresh",
+          "value": {
+            "kind": "integer",
+            "value": 400
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.num_wordends_per_frame",
+          "value": {
+            "kind": "integer",
+            "value": 10
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "CREC.Recognizer.max_model_states",
+          "value": {
+            "kind": "integer",
+            "value": 3600
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "comment",
+          "text": "# C:/users/dahan/esr/baseline/bin/srectestD.exe -parfile ./expr_large.par -grammar recog_nm/namesnnumsSC_dyn,addWords=1000 ",
+          "indent": ""
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.003",
+              "-3.15",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiff.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.001",
+              "-2.21",
+              "0.2105"
+            ]
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": "  ",
+            "separators": [
+              "    ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "       ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0161",
+              "0.9",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0",
+              "0.0",
+              "0.0"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "       ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": " "
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.sd13.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.0141",
+              "1.5",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "    ",
+            "after_equals": " ",
+            "separators": [
+              "    ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "-0.002",
+              "0.4",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": " ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.spf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.02",
+              "-8.63",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.0001",
+              "-4.5",
+              "0.05"
+            ]
+          },
+          "layout": {
+            "before_equals": "      ",
+            "after_equals": "  ",
+            "separators": [
+              "   ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.abs.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.000031",
+              "-1.67",
+              "0.0526"
+            ]
+          },
+          "layout": {
+            "before_equals": "     ",
+            "after_equals": "  ",
+            "separators": [
+              " ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.one_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.33",
+              "-5.5",
+              "0.85"
+            ]
+          },
+          "layout": {
+            "before_equals": "  ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "   "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "SREC.Confidence.sigmoid_param.gdiffpf.many_nbest",
+          "value": {
+            "kind": "decimals",
+            "values": [
+              "0.24",
+              "-3.59",
+              "0.3157"
+            ]
+          },
+          "layout": {
+            "before_equals": " ",
+            "after_equals": "  ",
+            "separators": [
+              "     ",
+              "  "
+            ],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "blank",
+          "whitespace": ""
+        },
+        {
+          "kind": "comment",
+          "text": " for G2P module",
+          "indent": ""
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Available",
+          "value": {
+            "kind": "affirmative",
+            "value": true
+          },
+          "layout": {
+            "before_equals": "   ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        },
+        {
+          "kind": "assignment",
+          "name": "G2P.Data",
+          "value": {
+            "kind": "token",
+            "value": "g2p/en-US-ttp.data"
+          },
+          "layout": {
+            "before_equals": "        ",
+            "after_equals": " ",
+            "separators": [],
+            "semicolon": false,
+            "before_semicolon": "",
+            "trailing": ""
+          }
+        }
+      ],
+      "serialization": {
+        "line_ending": "lf",
+        "final_newline": true
+      }
+    }
+  ]
+}

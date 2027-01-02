@@ -3,3 +3,25 @@
 *.dmg
 Stock321/
 .gocache/
+/target/
+/fuzz/target/
+/fuzz/artifacts/
+/fuzz/coverage/
+/fuzz/corpus/*/*
+!/fuzz/corpus/*/synthetic-*
+
+# Temporary scratch directories at the repository root
+/tmp/
+/temp/
+
+# Temporary files and editor backups
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.#*
+~$*
+
+__pycache__/
+*.pyc

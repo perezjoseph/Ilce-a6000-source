@@ -1,0 +1,396 @@
+{
+  "documents": [
+    {
+      "actions": [
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "SearchCaps",
+              "related_state_variable": "SearchCapabilities"
+            }
+          ],
+          "name": "GetSearchCapabilities"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "SortCaps",
+              "related_state_variable": "SortCapabilities"
+            }
+          ],
+          "name": "GetSortCapabilities"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "Id",
+              "related_state_variable": "SystemUpdateID"
+            }
+          ],
+          "name": "GetSystemUpdateID"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "in",
+              "name": "ObjectID",
+              "related_state_variable": "A_ARG_TYPE_ObjectID"
+            },
+            {
+              "direction": "in",
+              "name": "BrowseFlag",
+              "related_state_variable": "A_ARG_TYPE_BrowseFlag"
+            },
+            {
+              "direction": "in",
+              "name": "Filter",
+              "related_state_variable": "A_ARG_TYPE_Filter"
+            },
+            {
+              "direction": "in",
+              "name": "StartingIndex",
+              "related_state_variable": "A_ARG_TYPE_Index"
+            },
+            {
+              "direction": "in",
+              "name": "RequestedCount",
+              "related_state_variable": "A_ARG_TYPE_Count"
+            },
+            {
+              "direction": "in",
+              "name": "SortCriteria",
+              "related_state_variable": "A_ARG_TYPE_SortCriteria"
+            },
+            {
+              "direction": "out",
+              "name": "Result",
+              "related_state_variable": "A_ARG_TYPE_Result"
+            },
+            {
+              "direction": "out",
+              "name": "NumberReturned",
+              "related_state_variable": "A_ARG_TYPE_Count"
+            },
+            {
+              "direction": "out",
+              "name": "TotalMatches",
+              "related_state_variable": "A_ARG_TYPE_Count"
+            },
+            {
+              "direction": "out",
+              "name": "UpdateID",
+              "related_state_variable": "A_ARG_TYPE_UpdateID"
+            }
+          ],
+          "name": "Browse"
+        }
+      ],
+      "declaration_profile": "explicit_utf8",
+      "inode": 71944,
+      "path": "share/network/dlna/CdsDesc.xml",
+      "state_variables": [
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_ObjectID",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_Result",
+          "send_events": false
+        },
+        {
+          "allowed_values": [
+            "BrowseMetadata",
+            "BrowseDirectChildren"
+          ],
+          "data_type": "string",
+          "name": "A_ARG_TYPE_BrowseFlag",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_Filter",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_SortCriteria",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "A_ARG_TYPE_Index",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "A_ARG_TYPE_Count",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "A_ARG_TYPE_UpdateID",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "SearchCapabilities",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "SortCapabilities",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "SystemUpdateID",
+          "send_events": true
+        }
+      ]
+    },
+    {
+      "actions": [
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "Source",
+              "related_state_variable": "SourceProtocolInfo"
+            },
+            {
+              "direction": "out",
+              "name": "Sink",
+              "related_state_variable": "SinkProtocolInfo"
+            }
+          ],
+          "name": "GetProtocolInfo"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "ConnectionIDs",
+              "related_state_variable": "CurrentConnectionIDs"
+            }
+          ],
+          "name": "GetCurrentConnectionIDs"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "in",
+              "name": "ConnectionID",
+              "related_state_variable": "A_ARG_TYPE_ConnectionID"
+            },
+            {
+              "direction": "out",
+              "name": "RcsID",
+              "related_state_variable": "A_ARG_TYPE_RcsID"
+            },
+            {
+              "direction": "out",
+              "name": "AVTransportID",
+              "related_state_variable": "A_ARG_TYPE_AVTransportID"
+            },
+            {
+              "direction": "out",
+              "name": "ProtocolInfo",
+              "related_state_variable": "A_ARG_TYPE_ProtocolInfo"
+            },
+            {
+              "direction": "out",
+              "name": "PeerConnectionManager",
+              "related_state_variable": "A_ARG_TYPE_ConnectionManager"
+            },
+            {
+              "direction": "out",
+              "name": "PeerConnectionID",
+              "related_state_variable": "A_ARG_TYPE_ConnectionID"
+            },
+            {
+              "direction": "out",
+              "name": "Direction",
+              "related_state_variable": "A_ARG_TYPE_Direction"
+            },
+            {
+              "direction": "out",
+              "name": "Status",
+              "related_state_variable": "A_ARG_TYPE_ConnectionStatus"
+            }
+          ],
+          "name": "GetCurrentConnectionInfo"
+        }
+      ],
+      "declaration_profile": "explicit_utf8",
+      "inode": 71937,
+      "path": "share/network/dlna/CmsDesc.xml",
+      "state_variables": [
+        {
+          "data_type": "string",
+          "name": "SourceProtocolInfo",
+          "send_events": true
+        },
+        {
+          "data_type": "string",
+          "name": "SinkProtocolInfo",
+          "send_events": true
+        },
+        {
+          "data_type": "string",
+          "name": "CurrentConnectionIDs",
+          "send_events": true
+        },
+        {
+          "allowed_values": [
+            "OK",
+            "ContentFormatMismatch",
+            "InsufficientBandwidth",
+            "UnreliableChannel",
+            "Unknown"
+          ],
+          "data_type": "string",
+          "name": "A_ARG_TYPE_ConnectionStatus",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_ConnectionManager",
+          "send_events": false
+        },
+        {
+          "allowed_values": [
+            "Input",
+            "Output"
+          ],
+          "data_type": "string",
+          "name": "A_ARG_TYPE_Direction",
+          "send_events": false
+        },
+        {
+          "data_type": "string",
+          "name": "A_ARG_TYPE_ProtocolInfo",
+          "send_events": false
+        },
+        {
+          "data_type": "i4",
+          "name": "A_ARG_TYPE_ConnectionID",
+          "send_events": false
+        },
+        {
+          "data_type": "i4",
+          "name": "A_ARG_TYPE_AVTransportID",
+          "send_events": false
+        },
+        {
+          "data_type": "i4",
+          "name": "A_ARG_TYPE_RcsID",
+          "send_events": false
+        }
+      ]
+    },
+    {
+      "actions": [
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "out",
+              "name": "ObjectID",
+              "related_state_variable": "X_A_ARG_TYPE_ObjectID"
+            }
+          ],
+          "name": "X_GetPushRoot"
+        },
+        {
+          "argument_list_present": false,
+          "arguments": [],
+          "name": "X_TransferStart"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "in",
+              "name": "ErrCode",
+              "related_state_variable": "X_A_ARG_TYPE_ErrCode"
+            }
+          ],
+          "name": "X_TransferEnd"
+        },
+        {
+          "argument_list_present": true,
+          "arguments": [
+            {
+              "direction": "in",
+              "name": "NumTotal",
+              "related_state_variable": ">X_A_ARG_TYPE_NumTotal"
+            },
+            {
+              "direction": "in",
+              "name": "NumTransferd",
+              "related_state_variable": ">X_A_ARG_TYPE_NumTransferd"
+            }
+          ],
+          "name": "X_TransferProgress"
+        }
+      ],
+      "declaration_profile": "explicit_utf8",
+      "inode": 71935,
+      "path": "share/network/dlna/XPlsDesc.xml",
+      "state_variables": [
+        {
+          "data_type": "string",
+          "name": "X_A_ARG_TYPE_ObjectID",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "X_A_ARG_TYPE_NumTotal",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "X_A_ARG_TYPE_NumTransferd",
+          "send_events": false
+        },
+        {
+          "data_type": "ui4",
+          "name": "X_A_ARG_TYPE_ErrCode",
+          "send_events": false
+        }
+      ]
+    }
+  ],
+  "format": "dlna_service_actions",
+  "namespace": "urn:schemas-upnp-org:service-1-0",
+  "partition": 15,
+  "schema_version": 1,
+  "serialization": {
+    "declaration_profiles": {
+      "explicit_utf8": {
+        "encoding": "utf-8",
+        "space_before_close": false
+      }
+    },
+    "final_newline": true,
+    "indent": "  ",
+    "line_ending": "crlf",
+    "xml_version": "1.0"
+  },
+  "specification_version": {
+    "major": 1,
+    "minor": 0
+  }
+}

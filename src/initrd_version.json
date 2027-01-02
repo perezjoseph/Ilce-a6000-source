@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "format": "numeric_build_version",
+  "build_id": "34135",
+  "component_id": "14",
+  "stamp": {
+    "date": "2019-01-24",
+    "suffix": "01"
+  },
+  "line_ending": "none"
+}

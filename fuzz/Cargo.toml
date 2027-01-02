@@ -1,0 +1,29 @@
+[package]
+name = "a6000-inspect-fuzz"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+members = ["."]
+
+[dependencies]
+a6000-inspect = { path = ".." }
+libfuzzer-sys = "0.4"
+
+[[bin]]
+name = "ufu"
+path = "fuzz_targets/ufu.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "warm_boot"
+path = "fuzz_targets/warm_boot.rs"
+test = false
+doc = false
+bench = false

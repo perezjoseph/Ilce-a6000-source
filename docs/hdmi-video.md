@@ -2,7 +2,7 @@
 
 ## What the available evidence supports
 
-The workspace contains the stock 3.21 Windows update executable and its UFU container. The camera-side AV modules are inside FDAT, which the local tooling treats as opaque. The analysis below uses the linked firmware notes and Sony's user-facing documentation. Native AV function behavior and hardware timing remain unverified.
+The stock 3.21 Windows updater contains a UFU container. The camera-side AV modules are inside FDAT, which the inspector treats as opaque. The analysis below uses the linked firmware notes and Sony's user-facing documentation. Native AV function behavior and hardware timing remain unverified.
 
 | Area | Evidence | Remaining question |
 |---|---|---|
@@ -13,14 +13,14 @@ The workspace contains the stock 3.21 Windows update executable and its UFU cont
 
 ## Build and test
 
-The `av` package is an independent Go model for offline tests. It exposes per-output OSD policy, documented recording presets, Dual Video REC availability, and MOVIE-button start permission. Each positive rule is tied to the sources above. It neither renders HDMI nor encodes video, and its API defines no camera ABI.
+The Rust `av` module models per-output OSD policy, documented recording presets, Dual Video REC availability, and MOVIE-button start permission for offline tests. Each positive rule is tied to the sources above.
 
-Run these commands from the repository directory on Windows.
+Run these commands from the repository directory on Linux or Windows with the stable Rust toolchain.
 
 ```powershell
-go test ./...
-go vet ./...
-go build -trimpath -o a6000-inspect.exe .
+cargo test --locked
+cargo clippy --locked --all-targets -- -D warnings
+cargo build --locked --release
 ```
 
 The recording table distinguishes interlaced field-rate labels from progressive frame-rate labels and average bit rates from maximums. The HDMI model implements only the app branch described for Info Display Off. Info Display On leaves routing to the caller.
@@ -46,7 +46,7 @@ The published camera extraction directory contains a manifest and a README. Its 
 Run the inspector against an existing local ARM ELF module to record its fingerprint, dynamic `scenario_run` export, and matching OSAL imports when these symbols are present.
 
 ```powershell
-.\a6000-inspect.exe av-elf C:\path\to\scenario.so
+cargo run --locked --release -- av-elf C:\path\to\scenario.so
 ```
 
 The command reads the ELF and emits JSON. The raw symbol value preserves the ARM Thumb flag when present. Dynamic symbol evidence describes the file's linking interface. Call relationships and runtime behavior require further analysis.

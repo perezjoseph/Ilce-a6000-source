@@ -1,28 +1,56 @@
-# Sony A6000 stock updater inspection
+# Sony A6000 firmware inspection
 
-This Go command inventories the UFU container in the Sony ILCE-6000 Windows updater or in a standalone DAT. It opens a local file for reading and prints JSON. Use the full-file and UFU SHA-256 values to identify and compare artifacts. The command treats FDAT as opaque.
+The Rust inspector inventories the UFU container in the Sony ILCE-6000 Windows updater or in a standalone DAT. It opens a local file for reading and prints JSON. Use the full-file and UFU SHA-256 values to identify and compare artifacts. The command treats FDAT as opaque.
 
-See [HDMI and recording](docs/hdmi-video.md) for the offline behavior model and plaintext ARM ELF inventory command.
+Run `cargo run --locked -- firmware ../outDir` to analyze an extracted 3.21 firmware tree. [Stock inspection report](tests/fixtures/stock321.json)
 
-## Build and test on Windows
+The Rust AV module models HDMI and recording behavior offline. Run `cargo run --locked -- av-elf path/to/scenario.so` to inspect a supplied plaintext ARM module. [HDMI and recording guide](docs/hdmi-video.md)
 
-Run these commands from this directory in PowerShell with Go 1.25 or newer.
+The GitHub Actions workflow boots stock firmware or a candidate build in QEMU and checks camera controls on Linux. Supply a prepared firmware fixture for this job. [Linux firmware test guide](docs/firmware-ci.md) · [Workflow](.github/workflows/firmware.yml)
 
-```powershell
-go test ./...
-go vet ./...
-go build -trimpath -o a6000-inspect.exe .
-.\a6000-inspect.exe ..\Update_ILCE6000V321.exe
+## Build and test
+
+Run these commands from this directory with the stable Rust toolchain on Linux or Windows.
+
+```sh
+cargo test --locked
+cargo clippy --locked --all-targets -- -D warnings
+cargo build --locked --release
 ```
 
-Run the stock regression test when the original updater and the standalone DAT are both available.
+To inspect a stock updater saved in the parent directory, run `cargo run --locked --release -- ../Update_ILCE6000V321.exe`.
+
+With PowerShell, Python 3, and Rust installed, run `./build/check.ps1` to test and lint the inspector and run the encoder checks.
+
+Run the remaining Linux CI checks for the Python encoder and the Rust QEMU runner with these commands.
+
+```sh
+python3 tests/test_tpzl_encode.py
+cargo test --locked --manifest-path ci/firmware-test/Cargo.toml
+```
+
+When the original updater, standalone DAT, and extracted image tree are available, set `A6000_STOCK_DIR` and `A6000_OUT_DIR` to include them in the regression tests. For the usual directory layout, run the following command on Linux.
+
+```sh
+A6000_STOCK_DIR=.. A6000_OUT_DIR=../outDir cargo test --locked --release
+```
+
+In PowerShell, set the same variables before running Cargo.
 
 ```powershell
 $env:A6000_STOCK_DIR = (Resolve-Path ..).Path
-go test -count=1 -run '^TestStock321$' -v
+$env:A6000_OUT_DIR = (Resolve-Path ../outDir).Path
+cargo test --locked --release
 ```
 
-The standard test suite covers PE32 and PE32+ overlays, UFU framing, chunk length bounds, ambiguous containers, and offsets near scan block boundaries. For a short fuzz run, use `go test -run '^$' -fuzz '^Fuzz' -fuzztime 10s -parallel 2`.
+The standard test suite covers PE32 and PE32+ overlays, UFU framing, chunk length bounds, ambiguous containers, and offsets near scan block boundaries.
+
+On Linux with nightly Rust and `cargo-fuzz` installed, run the parser fuzz tests from this directory. Both targets start with a synthetic fixture.
+
+```sh
+cargo +nightly fuzz run ufu -- -max_total_time=20 -max_len=65536
+cargo +nightly fuzz run warm_boot -- -max_total_time=20 -max_len=65536
+```
 
 The JSON field `ufu.offset` is relative to the input file. The chunk `header_offset` and `data_offset` fields are relative to the start of the UFU container. Offsets and lengths are in bytes. The PE scan covers the overlay after the file-backed sections up to the certificate table, or to EOF if the PE has no certificate table. The scanner skips the contents of each well-framed container during the search for additional top-level candidates.
 
@@ -53,7 +81,7 @@ The embedded UFU starts at executable offset `0x80242` and spans 212,988,056 byt
 
 ## Camera-side reference map
 
-The following are claims from the supplied project notes. Local verification covered the outer Windows PE and UFU only.
+The following are claims from the supplied project notes.
 
 | Area | Evidence described in the notes |
 |---|---|

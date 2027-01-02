@@ -1,0 +1,4397 @@
+{
+  "schema_version": 1,
+  "format": "event_log_tags",
+  "partition": 16,
+  "path": "etc/event-log-tags",
+  "inode": 39080,
+  "serialization": {
+    "line_ending": "lf",
+    "final_newline": true
+  },
+  "records": [
+    {
+      "id": 42,
+      "name": "answer",
+      "fields": [
+        {
+          "label": "to life the universe etc",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 314,
+      "name": "pi",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 2718,
+      "name": "e",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 2719,
+      "name": "configuration_changed",
+      "fields": [
+        {
+          "label": "config mask",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2720,
+      "name": "sync",
+      "fields": [
+        {
+          "label": "id",
+          "type": 3
+        },
+        {
+          "label": "event",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "source",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "account",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2721,
+      "name": "cpu",
+      "fields": [
+        {
+          "label": "total",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "user",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "system",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "iowait",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "irq",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "softirq",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2722,
+      "name": "battery_level",
+      "fields": [
+        {
+          "label": "level",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "voltage",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "temperature",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2723,
+      "name": "battery_status",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "health",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "present",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "plugged",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "technology",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2724,
+      "name": "power_sleep_requested",
+      "fields": [
+        {
+          "label": "wakeLocksCleared",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2725,
+      "name": "power_screen_broadcast_send",
+      "fields": [
+        {
+          "label": "wakelockCount",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2726,
+      "name": "power_screen_broadcast_done",
+      "fields": [
+        {
+          "label": "on",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "broadcastDuration",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "wakelockCount",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2727,
+      "name": "power_screen_broadcast_stop",
+      "fields": [
+        {
+          "label": "which",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "wakelockCount",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2728,
+      "name": "power_screen_state",
+      "fields": [
+        {
+          "label": "offOrOn",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "becauseOfUser",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "totalTouchDownTime",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "touchCycles",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2729,
+      "name": "power_partial_wake_state",
+      "fields": [
+        {
+          "label": "releasedorAcquired",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "tag",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2730,
+      "name": "battery_discharge",
+      "fields": [
+        {
+          "label": "duration",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "minLevel",
+          "type": 1,
+          "unit": 6
+        },
+        {
+          "label": "maxLevel",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2740,
+      "name": "location_controller",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 2741,
+      "name": "force_gc",
+      "fields": [
+        {
+          "label": "reason",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2742,
+      "name": "tickle",
+      "fields": [
+        {
+          "label": "authority",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2744,
+      "name": "free_storage_changed",
+      "fields": [
+        {
+          "label": "data",
+          "type": 2,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2745,
+      "name": "low_storage",
+      "fields": [
+        {
+          "label": "data",
+          "type": 2,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2746,
+      "name": "free_storage_left",
+      "fields": [
+        {
+          "label": "data",
+          "type": 2,
+          "unit": 2
+        },
+        {
+          "label": "system",
+          "type": 2,
+          "unit": 2
+        },
+        {
+          "label": "cache",
+          "type": 2,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2747,
+      "name": "contacts_aggregation",
+      "fields": [
+        {
+          "label": "aggregation time",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "count",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 2750,
+      "name": "notification_enqueue",
+      "fields": [
+        {
+          "label": "pkg",
+          "type": 3
+        },
+        {
+          "label": "id",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "notification",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2751,
+      "name": "notification_cancel",
+      "fields": [
+        {
+          "label": "pkg",
+          "type": 3
+        },
+        {
+          "label": "id",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "required_flags",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2752,
+      "name": "notification_cancel_all",
+      "fields": [
+        {
+          "label": "pkg",
+          "type": 3
+        },
+        {
+          "label": "required_flags",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2802,
+      "name": "watchdog",
+      "fields": [
+        {
+          "label": "Service",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2803,
+      "name": "watchdog_proc_pss",
+      "fields": [
+        {
+          "label": "Process",
+          "type": 3
+        },
+        {
+          "label": "Pid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Pss",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2804,
+      "name": "watchdog_soft_reset",
+      "fields": [
+        {
+          "label": "Process",
+          "type": 3
+        },
+        {
+          "label": "Pid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "MaxPss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Pss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Skip",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2805,
+      "name": "watchdog_hard_reset",
+      "fields": [
+        {
+          "label": "Process",
+          "type": 3
+        },
+        {
+          "label": "Pid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "MaxPss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Pss",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2806,
+      "name": "watchdog_pss_stats",
+      "fields": [
+        {
+          "label": "EmptyPss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "EmptyCount",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "BackgroundPss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "BackgroundCount",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "ServicePss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "ServiceCount",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "VisiblePss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "VisibleCount",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "ForegroundPss",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "ForegroundCount",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "NoPssCount",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2807,
+      "name": "watchdog_proc_stats",
+      "fields": [
+        {
+          "label": "DeathsInOne",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "DeathsInTwo",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "DeathsInThree",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "DeathsInFour",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "DeathsInFive",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2808,
+      "name": "watchdog_scheduled_reboot",
+      "fields": [
+        {
+          "label": "Now",
+          "type": 2,
+          "unit": 1
+        },
+        {
+          "label": "Interval",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "StartTime",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "Window",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "Skip",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2809,
+      "name": "watchdog_meminfo",
+      "fields": [
+        {
+          "label": "MemFree",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Buffers",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Cached",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Active",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Inactive",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "AnonPages",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Mapped",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "Slab",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "SReclaimable",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "SUnreclaim",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "PageTables",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2810,
+      "name": "watchdog_vmstat",
+      "fields": [
+        {
+          "label": "runtime",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "pgfree",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "pgactivate",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "pgdeactivate",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "pgfault",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "pgmajfault",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2811,
+      "name": "watchdog_requested_reboot",
+      "fields": [
+        {
+          "label": "NoWait",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "ScheduleInterval",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "RecheckInterval",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "StartTime",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "Window",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "MinScreenOff",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "MinNextAlarm",
+          "type": 1,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2820,
+      "name": "backup_data_changed",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2821,
+      "name": "backup_start",
+      "fields": [
+        {
+          "label": "Transport",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2822,
+      "name": "backup_transport_failure",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2823,
+      "name": "backup_agent_failure",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        },
+        {
+          "label": "Message",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2824,
+      "name": "backup_package",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        },
+        {
+          "label": "Size",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2825,
+      "name": "backup_success",
+      "fields": [
+        {
+          "label": "Packages",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "Time",
+          "type": 1,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2826,
+      "name": "backup_reset",
+      "fields": [
+        {
+          "label": "Transport",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 2827,
+      "name": "backup_initialize",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 2830,
+      "name": "restore_start",
+      "fields": [
+        {
+          "label": "Transport",
+          "type": 3
+        },
+        {
+          "label": "Source",
+          "type": 2,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2831,
+      "name": "restore_transport_failure",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 2832,
+      "name": "restore_agent_failure",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        },
+        {
+          "label": "Message",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2833,
+      "name": "restore_package",
+      "fields": [
+        {
+          "label": "Package",
+          "type": 3
+        },
+        {
+          "label": "Size",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 2834,
+      "name": "restore_success",
+      "fields": [
+        {
+          "label": "Packages",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "Time",
+          "type": 1,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 3000,
+      "name": "boot_progress_start",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3010,
+      "name": "boot_progress_system_run",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3020,
+      "name": "boot_progress_preload_start",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3030,
+      "name": "boot_progress_preload_end",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3040,
+      "name": "boot_progress_ams_ready",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3050,
+      "name": "boot_progress_enable_screen",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3060,
+      "name": "boot_progress_pms_start",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3070,
+      "name": "boot_progress_pms_system_scan_start",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3080,
+      "name": "boot_progress_pms_data_scan_start",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3090,
+      "name": "boot_progress_pms_scan_end",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 3100,
+      "name": "boot_progress_pms_ready",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 4000,
+      "name": "calendar_upgrade_receiver",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 4100,
+      "name": "contacts_upgrade_receiver",
+      "fields": [
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 20001,
+      "name": "dvm_gc_info",
+      "fields": [
+        {
+          "label": "custom",
+          "type": 2
+        },
+        {
+          "label": "custom",
+          "type": 2
+        },
+        {
+          "label": "custom",
+          "type": 2
+        },
+        {
+          "label": "custom",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 20002,
+      "name": "dvm_gc_madvise_info",
+      "fields": [
+        {
+          "label": "total",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "zygote",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 20003,
+      "name": "dvm_lock_sample",
+      "fields": [
+        {
+          "label": "process",
+          "type": 3
+        },
+        {
+          "label": "main",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "thread",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "file",
+          "type": 3
+        },
+        {
+          "label": "line",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "ownerfile",
+          "type": 3
+        },
+        {
+          "label": "ownerline",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "sample_percent",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30001,
+      "name": "am_finish_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "Reason",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30002,
+      "name": "am_task_to_front",
+      "fields": [
+        {
+          "label": "Task",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30003,
+      "name": "am_new_intent",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "Action",
+          "type": 3
+        },
+        {
+          "label": "MIME Type",
+          "type": 3
+        },
+        {
+          "label": "URI",
+          "type": 3
+        },
+        {
+          "label": "Flags",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30004,
+      "name": "am_create_task",
+      "fields": [
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30005,
+      "name": "am_create_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "Action",
+          "type": 3
+        },
+        {
+          "label": "MIME Type",
+          "type": 3
+        },
+        {
+          "label": "URI",
+          "type": 3
+        },
+        {
+          "label": "Flags",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30006,
+      "name": "am_restart_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30007,
+      "name": "am_resume_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30008,
+      "name": "am_anr",
+      "fields": [
+        {
+          "label": "pid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Package Name",
+          "type": 3
+        },
+        {
+          "label": "Flags",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "reason",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30009,
+      "name": "activity_launch_time",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30010,
+      "name": "am_proc_bound",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30011,
+      "name": "am_proc_died",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30012,
+      "name": "am_failed_to_pause",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Wanting to pause",
+          "type": 3
+        },
+        {
+          "label": "Currently pausing",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30013,
+      "name": "am_pause_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30014,
+      "name": "am_proc_start",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "UID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        },
+        {
+          "label": "Type",
+          "type": 3
+        },
+        {
+          "label": "Component",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30015,
+      "name": "am_proc_bad",
+      "fields": [
+        {
+          "label": "UID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30016,
+      "name": "am_proc_good",
+      "fields": [
+        {
+          "label": "UID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30017,
+      "name": "am_low_memory",
+      "fields": [
+        {
+          "label": "Num Processes",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30018,
+      "name": "am_destroy_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30019,
+      "name": "am_relaunch_resume_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30020,
+      "name": "am_relaunch_activity",
+      "fields": [
+        {
+          "label": "Token",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Task ID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30021,
+      "name": "am_on_paused_called",
+      "fields": [
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30022,
+      "name": "am_on_resume_called",
+      "fields": [
+        {
+          "label": "Component Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30023,
+      "name": "am_kill",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        },
+        {
+          "label": "OomAdj",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Reason",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30024,
+      "name": "am_broadcast_discard_filter",
+      "fields": [
+        {
+          "label": "Broadcast",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Action",
+          "type": 3
+        },
+        {
+          "label": "Receiver Number",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "BroadcastFilter",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30025,
+      "name": "am_broadcast_discard_app",
+      "fields": [
+        {
+          "label": "Broadcast",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Action",
+          "type": 3
+        },
+        {
+          "label": "Receiver Number",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "App",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30030,
+      "name": "am_create_service",
+      "fields": [
+        {
+          "label": "Service Record",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Name",
+          "type": 3
+        },
+        {
+          "label": "Intent",
+          "type": 3
+        },
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30031,
+      "name": "am_destroy_service",
+      "fields": [
+        {
+          "label": "Service Record",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Name",
+          "type": 3
+        },
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30032,
+      "name": "am_process_crashed_too_much",
+      "fields": [
+        {
+          "label": "Name",
+          "type": 3
+        },
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30033,
+      "name": "am_drop_process",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 30034,
+      "name": "am_service_crashed_too_much",
+      "fields": [
+        {
+          "label": "Crash Count",
+          "type": 1,
+          "unit": 1
+        },
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30035,
+      "name": "am_schedule_service_restart",
+      "fields": [
+        {
+          "label": "Component Name",
+          "type": 3
+        },
+        {
+          "label": "Time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 30036,
+      "name": "am_provider_lost_process",
+      "fields": [
+        {
+          "label": "Package Name",
+          "type": 3
+        },
+        {
+          "label": "UID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30037,
+      "name": "am_process_start_timeout",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "UID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30039,
+      "name": "am_crash",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        },
+        {
+          "label": "Flags",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Exception",
+          "type": 3
+        },
+        {
+          "label": "Message",
+          "type": 3
+        },
+        {
+          "label": "File",
+          "type": 3
+        },
+        {
+          "label": "Line",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30040,
+      "name": "am_wtf",
+      "fields": [
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Process Name",
+          "type": 3
+        },
+        {
+          "label": "Flags",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Tag",
+          "type": 3
+        },
+        {
+          "label": "Message",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 31000,
+      "name": "wm_no_surface_memory",
+      "fields": [
+        {
+          "label": "Window",
+          "type": 3
+        },
+        {
+          "label": "PID",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Operation",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 32000,
+      "name": "imf_force_reconnect_ime",
+      "fields": [
+        {
+          "label": "IME",
+          "type": 4
+        },
+        {
+          "label": "Time Since Connect",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "Showing",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 50000,
+      "name": "menu_item_selected",
+      "fields": [
+        {
+          "label": "Menu type where 0 is options and 1 is context",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "Menu item title",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 50001,
+      "name": "menu_opened",
+      "fields": [
+        {
+          "label": "Menu type where 0 is options and 1 is context",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50020,
+      "name": "connectivity_state_changed",
+      "fields": [
+        {
+          "label": "custom",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50021,
+      "name": "wifi_network_state_changed",
+      "fields": [
+        {
+          "label": "network_state",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50022,
+      "name": "wifi_supplicant_state_changed",
+      "fields": [
+        {
+          "label": "supplicant_state",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50023,
+      "name": "wifi_driver_state_changed",
+      "fields": [
+        {
+          "label": "driver_state",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50024,
+      "name": "wifi_interface_configuration_state_changed",
+      "fields": [
+        {
+          "label": "IP_configuration",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50025,
+      "name": "wifi_supplicant_connection_state_changed",
+      "fields": [
+        {
+          "label": "connected",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50100,
+      "name": "pdp_bad_dns_address",
+      "fields": [
+        {
+          "label": "dns_address",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50101,
+      "name": "pdp_radio_reset_countdown_triggered",
+      "fields": [
+        {
+          "label": "out_packet_count",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50102,
+      "name": "pdp_radio_reset",
+      "fields": [
+        {
+          "label": "out_packet_count",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50103,
+      "name": "pdp_context_reset",
+      "fields": [
+        {
+          "label": "out_packet_count",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50104,
+      "name": "pdp_reregister_network",
+      "fields": [
+        {
+          "label": "out_packet_count",
+          "type": 1,
+          "unit": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 50105,
+      "name": "pdp_setup_fail",
+      "fields": [
+        {
+          "label": "cause",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_type",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50106,
+      "name": "call_drop",
+      "fields": [
+        {
+          "label": "cause",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_type",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50107,
+      "name": "data_network_registration_fail",
+      "fields": [
+        {
+          "label": "op_numeric",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50108,
+      "name": "data_network_status_on_radio_off",
+      "fields": [
+        {
+          "label": "dc_state",
+          "type": 3
+        },
+        {
+          "label": "enable",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50109,
+      "name": "pdp_network_drop",
+      "fields": [
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_type",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50110,
+      "name": "cdma_data_setup_failed",
+      "fields": [
+        {
+          "label": "cause",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_type",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50111,
+      "name": "cdma_data_drop",
+      "fields": [
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_type",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50112,
+      "name": "gsm_rat_switched",
+      "fields": [
+        {
+          "label": "cid",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_from",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "network_to",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50113,
+      "name": "gsm_data_state_change",
+      "fields": [
+        {
+          "label": "oldState",
+          "type": 3
+        },
+        {
+          "label": "newState",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50114,
+      "name": "gsm_service_state_change",
+      "fields": [
+        {
+          "label": "oldState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "oldGprsState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "newState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "newGprsState",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50115,
+      "name": "cdma_data_state_change",
+      "fields": [
+        {
+          "label": "oldState",
+          "type": 3
+        },
+        {
+          "label": "newState",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 50116,
+      "name": "cdma_service_state_change",
+      "fields": [
+        {
+          "label": "oldState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "oldDataState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "newState",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "newDataState",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 51000,
+      "name": "socket_stats",
+      "fields": [
+        {
+          "label": "send",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "recv",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "ip",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "port",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "close",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52000,
+      "name": "db_sample",
+      "fields": [
+        {
+          "label": "db",
+          "type": 3
+        },
+        {
+          "label": "sql",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "blocking_package",
+          "type": 3
+        },
+        {
+          "label": "sample_percent",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52001,
+      "name": "http_stats",
+      "fields": [
+        {
+          "label": "useragent",
+          "type": 3
+        },
+        {
+          "label": "response",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "processing",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "tx",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "rx",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52002,
+      "name": "content_query_sample",
+      "fields": [
+        {
+          "label": "uri",
+          "type": 3
+        },
+        {
+          "label": "projection",
+          "type": 3
+        },
+        {
+          "label": "selection",
+          "type": 3
+        },
+        {
+          "label": "sortorder",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "blocking_package",
+          "type": 3
+        },
+        {
+          "label": "sample_percent",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52003,
+      "name": "content_update_sample",
+      "fields": [
+        {
+          "label": "uri",
+          "type": 3
+        },
+        {
+          "label": "operation",
+          "type": 3
+        },
+        {
+          "label": "selection",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "blocking_package",
+          "type": 3
+        },
+        {
+          "label": "sample_percent",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52004,
+      "name": "binder_sample",
+      "fields": [
+        {
+          "label": "descriptor",
+          "type": 3
+        },
+        {
+          "label": "method_num",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "time",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "blocking_package",
+          "type": 3
+        },
+        {
+          "label": "sample_percent",
+          "type": 1,
+          "unit": 6
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60000,
+      "name": "viewroot_draw",
+      "fields": [
+        {
+          "label": "Draw time",
+          "type": 1,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 60001,
+      "name": "viewroot_layout",
+      "fields": [
+        {
+          "label": "Layout time",
+          "type": 1,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 60002,
+      "name": "view_build_drawing_cache",
+      "fields": [
+        {
+          "label": "View created drawing cache",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 60003,
+      "name": "view_use_drawing_cache",
+      "fields": [
+        {
+          "label": "View drawn using bitmap cache",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 60100,
+      "name": "sf_app_dequeue_before",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "identity",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60101,
+      "name": "sf_app_dequeue_after",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "identity",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60102,
+      "name": "sf_app_lock_before",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "identity",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60103,
+      "name": "sf_app_lock_after",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "identity",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60104,
+      "name": "sf_app_queue",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "identity",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 60105,
+      "name": "sf_repaint",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60106,
+      "name": "sf_composition_complete",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60107,
+      "name": "sf_unlock_clients",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60108,
+      "name": "sf_swapbuffers",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60109,
+      "name": "sf_repaint_done",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60110,
+      "name": "sf_fb_post_before",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60111,
+      "name": "sf_fb_post_after",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60112,
+      "name": "sf_fb_dequeue_before",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60113,
+      "name": "sf_fb_dequeue_after",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60114,
+      "name": "sf_fb_lock_before",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 60115,
+      "name": "sf_fb_lock_after",
+      "fields": [
+        {
+          "label": "buffer",
+          "type": 1
+        },
+        {
+          "label": "time",
+          "type": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 70000,
+      "name": "screen_toggled",
+      "fields": [
+        {
+          "label": "screen_state",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 70101,
+      "name": "browser_zoom_level_change",
+      "fields": [
+        {
+          "label": "start level",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "end level",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 70102,
+      "name": "browser_double_tap_duration",
+      "fields": [
+        {
+          "label": "duration",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 70103,
+      "name": "browser_bookmark_added",
+      "fields": [
+        {
+          "label": "url",
+          "type": 3
+        },
+        {
+          "label": "where",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 70104,
+      "name": "browser_page_loaded",
+      "fields": [
+        {
+          "label": "url",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 70105,
+      "name": "browser_timeonpage",
+      "fields": [
+        {
+          "label": "url",
+          "type": 3
+        },
+        {
+          "label": "time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 70150,
+      "name": "browser_snap_center",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 70151,
+      "name": "browser_text_size_change",
+      "fields": [
+        {
+          "label": "oldSize",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "newSize",
+          "type": 1,
+          "unit": 5
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 70200,
+      "name": "aggregation",
+      "fields": [
+        {
+          "label": "aggregation time",
+          "type": 2,
+          "unit": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 70201,
+      "name": "aggregation_test",
+      "fields": [
+        {
+          "label": "field1",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "field2",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "field3",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "field4",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "field5",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 70301,
+      "name": "phone_ui_enter",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 70302,
+      "name": "phone_ui_exit",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 70303,
+      "name": "phone_ui_button_click",
+      "fields": [
+        {
+          "label": "text",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 70304,
+      "name": "phone_ui_ringer_query_elapsed",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 70305,
+      "name": "phone_ui_multiple_query",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 71001,
+      "name": "qsb_start",
+      "fields": [
+        {
+          "label": "name",
+          "type": 3
+        },
+        {
+          "label": "version",
+          "type": 1
+        },
+        {
+          "label": "start_method",
+          "type": 3
+        },
+        {
+          "label": "latency",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "search_source",
+          "type": 3
+        },
+        {
+          "label": "enabled_sources",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 71002,
+      "name": "qsb_click",
+      "fields": [
+        {
+          "label": "position",
+          "type": 1
+        },
+        {
+          "label": "suggestions",
+          "type": 3
+        },
+        {
+          "label": "queried_sources",
+          "type": 3
+        },
+        {
+          "label": "num_chars",
+          "type": 1
+        },
+        {
+          "label": "click_type",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 71003,
+      "name": "qsb_search",
+      "fields": [
+        {
+          "label": "search_source",
+          "type": 3
+        },
+        {
+          "label": "method",
+          "type": 1
+        },
+        {
+          "label": "num_chars",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 71004,
+      "name": "qsb_voice_search",
+      "fields": [
+        {
+          "label": "search_source",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 71005,
+      "name": "qsb_exit",
+      "fields": [
+        {
+          "label": "suggestions",
+          "type": 3
+        },
+        {
+          "label": "num_chars",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 71006,
+      "name": "qsb_latency",
+      "fields": [
+        {
+          "label": "corpus",
+          "type": 3
+        },
+        {
+          "label": "latency",
+          "type": 1,
+          "unit": 3
+        },
+        {
+          "label": "num_chars",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 75000,
+      "name": "sqlite_mem_alarm_current",
+      "fields": [
+        {
+          "label": "current",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 75001,
+      "name": "sqlite_mem_alarm_max",
+      "fields": [
+        {
+          "label": "max",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 75002,
+      "name": "sqlite_mem_alarm_alloc_attempt",
+      "fields": [
+        {
+          "label": "attempts",
+          "type": 1,
+          "unit": 4
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 75003,
+      "name": "sqlite_mem_released",
+      "fields": [
+        {
+          "label": "Memory released",
+          "type": 1,
+          "unit": 2
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 75004,
+      "name": "sqlite_db_corrupt",
+      "fields": [
+        {
+          "label": "Database file corrupt",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 201001,
+      "name": "system_update",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "download_result",
+          "type": 1,
+          "unit": 5
+        },
+        {
+          "label": "bytes",
+          "type": 2,
+          "unit": 2
+        },
+        {
+          "label": "url",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 201002,
+      "name": "system_update_user",
+      "fields": [
+        {
+          "label": "action",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 202001,
+      "name": "vending_reconstruct",
+      "fields": [
+        {
+          "label": "changes",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 202901,
+      "name": "transaction_event",
+      "fields": [
+        {
+          "label": "data",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 203001,
+      "name": "sync_details",
+      "fields": [
+        {
+          "label": "authority",
+          "type": 3
+        },
+        {
+          "label": "send",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "recv",
+          "type": 1,
+          "unit": 2
+        },
+        {
+          "label": "details",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 203002,
+      "name": "google_http_request",
+      "fields": [
+        {
+          "label": "elapsed",
+          "type": 2,
+          "unit": 3
+        },
+        {
+          "label": "status",
+          "type": 1
+        },
+        {
+          "label": "appname",
+          "type": 3
+        },
+        {
+          "label": "reused",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 204001,
+      "name": "gtalkservice",
+      "fields": [
+        {
+          "label": "eventType",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 204002,
+      "name": "gtalk_connection",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 204003,
+      "name": "gtalk_conn_close",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1
+        },
+        {
+          "label": "duration",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 204004,
+      "name": "gtalk_heartbeat_reset",
+      "fields": [
+        {
+          "label": "interval_and_nt",
+          "type": 1
+        },
+        {
+          "label": "ip",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 204005,
+      "name": "c2dm",
+      "fields": [
+        {
+          "label": "packet_type",
+          "type": 1
+        },
+        {
+          "label": "persistent_id",
+          "type": 3
+        },
+        {
+          "label": "stream_id",
+          "type": 1
+        },
+        {
+          "label": "last_stream_id",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 205001,
+      "name": "setup_server_timeout",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 205002,
+      "name": "setup_required_captcha",
+      "fields": [
+        {
+          "label": "action",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 205003,
+      "name": "setup_io_error",
+      "fields": [
+        {
+          "label": "status",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 205004,
+      "name": "setup_server_error",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 205005,
+      "name": "setup_retries_exhausted",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 205006,
+      "name": "setup_no_data_network",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 205007,
+      "name": "setup_completed",
+      "fields": [],
+      "id_gap": 1,
+      "field_gaps": []
+    },
+    {
+      "id": 205008,
+      "name": "gls_account_tried",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 205009,
+      "name": "gls_account_saved",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    },
+    {
+      "id": 205010,
+      "name": "gls_authenticate",
+      "fields": [
+        {
+          "label": "status",
+          "type": 1
+        },
+        {
+          "label": "service",
+          "type": 3
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 205011,
+      "name": "google_mail_switch",
+      "fields": [
+        {
+          "label": "direction",
+          "type": 1
+        }
+      ],
+      "id_gap": 1,
+      "field_gaps": [
+        1
+      ]
+    }
+  ]
+}

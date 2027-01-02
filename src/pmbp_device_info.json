@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "format": "pmbp_device_info",
+  "partition": 15,
+  "path": "share/pmbp/DeviceInfo.xml",
+  "inode": 79948,
+  "serialization": {
+    "xml_version": "1.0",
+    "encoding": "utf-8",
+    "plist_version": "1.0",
+    "line_ending": "crlf",
+    "indent": "\t",
+    "final_newline": true,
+    "space_before_close": false,
+    "empty_integer_form": "paired"
+  },
+  "root": {
+    "kind": "dict",
+    "entries": [
+      {"key": "XMLFileType", "value": {"kind": "string", "value": "DeviceInfoXML"}},
+      {"key": "Version", "value": {"kind": "string", "value": "1.3.00.19200"}},
+      {
+        "key": "DeviceInfo",
+        "value": {
+          "kind": "dict",
+          "entries": [
+            {"key": "Category", "value": {"kind": "empty_integer"}},
+            {"key": "Feature", "value": {"kind": "empty_integer"}},
+            {"key": "Format", "value": {"kind": "empty_integer"}},
+            {
+              "key": "db",
+              "value": {
+                "kind": "dict",
+                "entries": [
+                  {"key": "name", "value": {"kind": "string", "value": "AVIndex"}},
+                  {"key": "version", "value": {"kind": "string", "value": "1.0.00"}}
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
