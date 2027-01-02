@@ -10,7 +10,7 @@ The GitHub Actions workflow boots stock firmware or a candidate build in QEMU an
 
 ## Build and test
 
-Run these commands from this directory with the stable Rust toolchain on Linux or Windows.
+Run these commands from this directory on Linux or Windows. With rustup installed, Cargo uses the Rust version pinned in `rust-toolchain.toml`.
 
 ```sh
 cargo test --locked
