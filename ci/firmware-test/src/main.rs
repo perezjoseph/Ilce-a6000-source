@@ -132,11 +132,12 @@ impl TestRun {
         &mut self,
         screen: Screen,
         evidence: &str,
-        button: Option<(Screen, &str)>,
+        buttons: &[(Screen, &str)],
     ) -> Result<()> {
         let last = self.output.join("last-lcd.ppm");
         let stage = format!("{screen:?} LCD");
-        let mut attempts = 0;
+        let mut attempts = vec![0; buttons.len()];
+        let mut previous_button = None;
         let mut starting_screen_since = None;
         loop {
             self.check(&stage)?;
@@ -150,30 +151,32 @@ impl TestRun {
                 self.passed(&stage);
                 return Ok(());
             }
-            if let Some((source, key)) = button {
-                if source.matches(rgb) {
-                    // A menu may be visible before its handlers accept buttons.
-                    // Only re-press when the same source row stays selected for
-                    // the full interval. A partially drawn destination resets it.
-                    let since = starting_screen_since.get_or_insert_with(Instant::now);
-                    let wait = if attempts == 0 {
-                        Duration::from_millis(800)
-                    } else {
-                        Duration::from_secs(8)
-                    };
-                    if since.elapsed() >= wait {
-                        ensure!(
-                            attempts < 3,
-                            "camera remained on {source:?} after three {key} presses"
-                        );
-                        if attempts > 0 {
-                            println!("Retry {key} after observing unchanged {source:?}");
-                        }
-                        self.monitor.tap(key)?;
-                        attempts += 1;
-                        starting_screen_since = None;
-                    }
+            let button = buttons.iter().position(|(source, _)| source.matches(rgb));
+            if button != previous_button {
+                starting_screen_since = None;
+                previous_button = button;
+            }
+            if let Some(index) = button {
+                let (source, key) = buttons[index];
+                // A slow host can queue a second MENU press before the guest
+                // handles the first, toggling the menu closed again.
+                let now = self.monitor.guest_cpu_time()?;
+                let since = starting_screen_since.get_or_insert(now);
+                let wait = if attempts[index] == 0 {
+                    Duration::from_millis(250)
                 } else {
+                    Duration::from_secs(3)
+                };
+                if now.saturating_sub(*since) >= wait {
+                    ensure!(
+                        attempts[index] < 3,
+                        "camera remained on {source:?} after three {key} presses"
+                    );
+                    if attempts[index] > 0 {
+                        println!("Retry {key} after observing unchanged {source:?}");
+                    }
+                    self.monitor.tap(key)?;
+                    attempts[index] += 1;
                     starting_screen_since = None;
                 }
             }
@@ -243,22 +246,19 @@ fn test_camera(fixture: &Path, qemu: &Path, output: &Path, timeout: Duration) ->
         deadline,
     };
     run.await_kernel(&private.path().join("ring.bin"))?;
-    run.await_screen(Screen::Shooting, "shooting.ppm", None)?;
-    run.await_screen(
-        Screen::Menu24M,
-        "menu-24m.ppm",
-        Some((Screen::Shooting, "m")),
-    )?;
+    run.await_screen(Screen::Shooting, "shooting.ppm", &[])?;
+    run.await_screen(Screen::Menu24M, "menu-24m.ppm", &[(Screen::Shooting, "m")])?;
     run.await_screen(
         Screen::ImageSize,
         "image-size.ppm",
-        Some((Screen::Menu24M, "ret")),
+        // If a delayed MENU press closed the menu, reopen it from the shooting LCD.
+        &[(Screen::Menu24M, "ret"), (Screen::Shooting, "m")],
     )?;
-    run.await_screen(Screen::Highlight12M, "", Some((Screen::ImageSize, "down")))?;
+    run.await_screen(Screen::Highlight12M, "", &[(Screen::ImageSize, "down")])?;
     run.await_screen(
         Screen::Menu12M,
         "menu-12m.ppm",
-        Some((Screen::Highlight12M, "ret")),
+        &[(Screen::Highlight12M, "ret")],
     )?;
     Ok(())
 }

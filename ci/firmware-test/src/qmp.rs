@@ -87,6 +87,13 @@ impl Monitor {
         Ok(())
     }
 
+    pub fn guest_cpu_time(&mut self) -> Result<Duration> {
+        // The runner uses -icount shift=0: each executed instruction counts as 1 ns.
+        let reply = self.command("query-replay", json!({}))?;
+        let instructions = reply["icount"].as_u64().context("missing QEMU icount")?;
+        Ok(Duration::from_nanos(instructions))
+    }
+
     pub fn tap(&mut self, key: &str) -> Result<()> {
         // QEMU holds and releases the camera button on its guest clock. A host
         // sleep can be shorter than one guest poll on a busy Actions runner.
@@ -101,6 +108,42 @@ impl Monitor {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn guest_clock_advances_only_with_qemu_instruction_count() {
+        let (client, mut server) = UnixStream::pair().unwrap();
+        let icount = 12_345_678_901_u64;
+        let elapsed_ns = 150_000_000;
+        writeln!(server, "{}", json!({"QMP": {}})).unwrap();
+        let replies = [
+            json!({}),
+            json!({"mode": "none", "icount": icount}),
+            json!({"mode": "none", "icount": icount}),
+            json!({"mode": "none", "icount": icount + elapsed_ns}),
+            json!({"mode": "none"}),
+        ];
+        for (index, reply) in replies.into_iter().enumerate() {
+            writeln!(server, "{}", json!({"id": index + 1, "return": reply})).unwrap();
+        }
+
+        let mut monitor = Monitor::new(client, Instant::now() + Duration::from_secs(5)).unwrap();
+        let start = monitor.guest_cpu_time().unwrap();
+        assert_eq!(start, Duration::from_nanos(icount));
+        assert_eq!(monitor.guest_cpu_time().unwrap(), start);
+        assert_eq!(
+            monitor.guest_cpu_time().unwrap() - start,
+            Duration::from_millis(150)
+        );
+        assert!(monitor.guest_cpu_time().is_err());
+        drop(monitor);
+
+        let mut requests = BufReader::new(server).lines();
+        for command in std::iter::once("qmp_capabilities").chain(["query-replay"; 4]) {
+            let request: Value = serde_json::from_str(&requests.next().unwrap().unwrap()).unwrap();
+            assert_eq!(request["execute"], command);
+        }
+        assert!(requests.next().is_none());
+    }
 
     #[test]
     fn events_do_not_satisfy_commands_and_errors_fail_the_test() {
