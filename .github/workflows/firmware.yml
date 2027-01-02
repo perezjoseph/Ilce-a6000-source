@@ -58,7 +58,10 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
-      - run: cargo test --locked
+      - name: Test the Rust inspector
+        run: |
+          rustc --version
+          cargo test --locked
       - run: python3 tests/test_tpzl_encode.py
       - run: cargo test --locked --manifest-path ci/firmware-test/Cargo.toml
 
@@ -117,7 +120,9 @@ jobs:
         run: bash ci/fetch-fixture.sh "$RUNNER_TEMP/fixture"
 
       - name: Check the camera boot inputs
-        run: cargo run --locked --manifest-path "$CARGO_MANIFEST" -- --fixture "$RUNNER_TEMP/fixture" --check-only
+        run: |
+          rustc --version
+          cargo run --locked --manifest-path "$CARGO_MANIFEST" -- --fixture "$RUNNER_TEMP/fixture" --check-only
 
       - name: Restore the camera emulator
         id: qemu
