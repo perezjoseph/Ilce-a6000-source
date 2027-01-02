@@ -40,9 +40,27 @@ The Actions job reports the boot and control timing in its run summary. Fixture 
 
 ## Configure GitHub Actions
 
-1. Make a prepared fixture archive available to the hosted runner. The preparation and export commands below can produce an archive from a supplied firmware tree. The exporter prints its SHA-256.
-2. In **Settings → Secrets and variables → Actions**, set the repository variable `ILCE6000_FIXTURE_SHA256` to that digest. Set `ILCE6000_FIXTURE_URL` to a CI-readable HTTPS URL, or set `ILCE6000_FIXTURE_ASSET_ID` to the numeric ID of an existing release asset in the same repository. Release assets inherit the repository's visibility. For a signed URL, store `ILCE6000_FIXTURE_URL` as a secret and run the workflow on the default branch by push or manual dispatch. Pull requests need a fixture accessible using the repository variables. A run missing its source or digest fails before building QEMU.
-3. Run **Actions → ILCE-6000 firmware → Run workflow**. Code pushes and pull requests trigger it automatically. The inspector, encoder, and runner tests run before the camera job. The first run for a given emulator build installs the build dependencies and compiles QEMU. Later runs reuse that binary. Each camera job retrieves and verifies the selected firmware bundle, boots a fresh camera, and records the result. The run's `camera-results` artifact contains the QEMU log and available LCD captures, including the last frame if a test fails.
+The preparation and export commands below produce a fixture tarball and print its SHA-256. Set the repository variable `ILCE6000_FIXTURE_SHA256` to that digest under **Settings → Secrets and variables → Actions**. Choose a source for the default fixture.
+
+- For an encrypted release asset, set `ILCE6000_ENCRYPTED_FIXTURE_ASSET_ID` to its numeric asset ID and store its passphrase in the Actions secret `ILCE6000_FIXTURE_KEY`. The runner decrypts the asset into temporary storage and checks the SHA-256 of the original tarball. Code pushes, same-repository pull requests and manual runs can boot this fixture. For fork pull requests and Dependabot events, the workflow runs the source tests and records why it skipped the camera job.
+- For a CI-readable tarball, set the variable `ILCE6000_FIXTURE_URL` to its HTTPS URL or `ILCE6000_FIXTURE_ASSET_ID` to its numeric release asset ID in this repository. To keep a signed URL private, store `ILCE6000_FIXTURE_URL` as a secret for pushes or manual runs on the default branch. The encrypted asset takes precedence when both are configured.
+
+To create an encrypted asset or rotate the fixture key, run these commands from the repository checkout in Bash. Use a new output filename if a previous encrypted file exists.
+
+```bash
+fixture=/path/to/stock-3.21.tar.gz
+encrypted="$fixture.gpg"
+passphrase=$(openssl rand -hex 32)
+printf '%s\n' "$passphrase" | gpg --batch --pinentry-mode loopback --passphrase-fd 0 \
+  --symmetric --cipher-algo AES256 --compress-algo none --output "$encrypted" "$fixture"
+printf '%s' "$passphrase" | gh secret set ILCE6000_FIXTURE_KEY
+unset passphrase
+sha256sum "$fixture"
+```
+
+Upload the `.gpg` file as a new release asset in this repository. On a public release, anyone can download the encrypted bytes. Update the asset ID and original tarball digest together with the key, then start **Actions → ILCE-6000 firmware → Run workflow**. An incomplete default configuration fails before QEMU builds. An explicit candidate source and digest run independently of the default.
+
+The first run for a given emulator build installs the build dependencies and compiles QEMU. Later runs reuse that binary. Each camera job boots a fresh fixture and records the result. The `camera-results` artifact contains the QEMU log and available LCD captures, including the last frame if a test fails.
 
 ## Test a changed firmware build
 

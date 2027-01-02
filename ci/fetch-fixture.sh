@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Fetch a boot fixture into a new directory. URLs may be pre-signed, so keep
 # the locator out of logs and attach the repository token only to its own API.
+set +x
 set -euo pipefail
+export -n FIXTURE_PASSPHRASE
 
 if [[ $# != 1 || -e $1 ]]; then
     echo "Usage: bash ci/fetch-fixture.sh NEW_DIRECTORY" >&2
@@ -9,17 +11,25 @@ if [[ $# != 1 || -e $1 ]]; then
 fi
 source_id=${SOURCE_OVERRIDE:-}
 digest=${DIGEST_OVERRIDE:-}
+encrypted_asset=''
 if [[ -n $source_id || -n $digest ]]; then
     if [[ -z $source_id || -z $digest ]]; then
         echo "A candidate needs both fixture_source and fixture_sha256." >&2
         exit 1
     fi
 else
-    source_id=${PRIVATE_FIXTURE_URL:-${DEFAULT_ASSET_ID:-${DEFAULT_FIXTURE_URL:-}}}
+    encrypted_asset=${DEFAULT_ENCRYPTED_ASSET_ID:-}
+    if [[ -n $encrypted_asset ]]; then
+        [[ $encrypted_asset =~ ^[0-9]+$ ]] || { echo "The encrypted fixture release asset ID must be numeric." >&2; exit 1; }
+        [[ -n ${FIXTURE_PASSPHRASE:-} ]] || { echo "The encrypted fixture needs its passphrase secret on a trusted run." >&2; exit 1; }
+        source_id=$encrypted_asset
+    else
+        source_id=${PRIVATE_FIXTURE_URL:-${DEFAULT_ASSET_ID:-${DEFAULT_FIXTURE_URL:-}}}
+    fi
     digest=${DEFAULT_FIXTURE_SHA256:-}
 fi
 if [[ -z $source_id || ! $digest =~ ^[[:xdigit:]]{64}$ ]]; then
-    echo "Configure ILCE6000_FIXTURE_SHA256 and a CI-readable ILCE6000_FIXTURE_URL or ILCE6000_FIXTURE_ASSET_ID. Private URL secrets are available on the default branch's push or manual runs." >&2
+    echo "Configure ILCE6000_FIXTURE_SHA256 and a CI-readable fixture URL, release asset ID, or encrypted release asset ID." >&2
     exit 1
 fi
 
@@ -42,7 +52,21 @@ else
         echo "Use an HTTPS URL or a numeric release asset ID in this repository." >&2
         exit 1
     fi
-    curl "${options[@]}" --output "$archive" -- "$source_id"
+    download=$archive
+    if [[ -n $encrypted_asset ]]; then
+        download="$work/archive.gpg"
+    fi
+    curl "${options[@]}" --output "$download" -- "$source_id"
+    if [[ -n $encrypted_asset ]]; then
+        mkdir -m 700 -- "$work/gnupg"
+        printf '%s\n' "$FIXTURE_PASSPHRASE" | gpg --homedir "$work/gnupg" --no-options --batch \
+            --pinentry-mode loopback --passphrase-fd 0 --no-symkey-cache --max-output 1073741824 \
+            --output "$archive" --decrypt -- "$download" || {
+            echo "Could not decrypt and verify the encrypted firmware fixture." >&2
+            exit 1
+        }
+        unset FIXTURE_PASSPHRASE
+    fi
 fi
 printf '%s  %s\n' "$digest" "$archive" | sha256sum --check --status || {
     echo "Downloaded fixture SHA-256 differs from the expected digest." >&2

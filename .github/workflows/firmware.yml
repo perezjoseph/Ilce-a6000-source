@@ -36,7 +36,25 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
+    outputs:
+      encrypted_fixture_access: ${{ steps.encrypted.outputs.access }}
     steps:
+      - name: Check access to the encrypted firmware fixture
+        id: encrypted
+        if: inputs.fixture_source == '' && inputs.fixture_sha256 == '' && vars.ILCE6000_ENCRYPTED_FIXTURE_ASSET_ID != ''
+        env:
+          ACCESS: >-
+            ${{ github.actor != 'dependabot[bot]' &&
+                (github.event_name == 'push' || github.event_name == 'workflow_dispatch' ||
+                 (github.event_name == 'pull_request' &&
+                  github.event.pull_request.head.repo.full_name == github.repository &&
+                  github.event.pull_request.user.login != 'dependabot[bot]')) &&
+                'allowed' || 'restricted' }}
+        run: |
+          echo "access=$ACCESS" >> "$GITHUB_OUTPUT"
+          if [[ "$ACCESS" == restricted ]]; then
+            echo 'Camera boot test skipped. This event cannot access the encrypted firmware key. The Rust and encoder tests run below.' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
@@ -47,6 +65,7 @@ jobs:
   firmware:
     name: Boot and test the camera firmware
     needs: runner-tests
+    if: needs.runner-tests.outputs.encrypted_fixture_access != 'restricted'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     permissions:
@@ -86,12 +105,19 @@ jobs:
           DIGEST_OVERRIDE: ${{ inputs.fixture_sha256 }}
           DEFAULT_FIXTURE_URL: ${{ vars.ILCE6000_FIXTURE_URL }}
           DEFAULT_ASSET_ID: ${{ vars.ILCE6000_FIXTURE_ASSET_ID }}
+          DEFAULT_ENCRYPTED_ASSET_ID: ${{ vars.ILCE6000_ENCRYPTED_FIXTURE_ASSET_ID }}
           DEFAULT_FIXTURE_SHA256: ${{ vars.ILCE6000_FIXTURE_SHA256 }}
-          PRIVATE_FIXTURE_URL: ${{ github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch && secrets.ILCE6000_FIXTURE_URL || '' }}
+          FIXTURE_PASSPHRASE: ${{ needs.runner-tests.outputs.encrypted_fixture_access == 'allowed' && secrets.ILCE6000_FIXTURE_KEY || '' }}
+          PRIVATE_FIXTURE_URL: >-
+            ${{ inputs.fixture_source == '' && inputs.fixture_sha256 == '' &&
+                needs.runner-tests.outputs.encrypted_fixture_access == '' &&
+                github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch &&
+                secrets.ILCE6000_FIXTURE_URL || '' }}
           GH_TOKEN: ${{ github.token }}
-        run: |
-          bash ci/fetch-fixture.sh "$RUNNER_TEMP/fixture"
-          cargo run --locked --manifest-path "$CARGO_MANIFEST" -- --fixture "$RUNNER_TEMP/fixture" --check-only
+        run: bash ci/fetch-fixture.sh "$RUNNER_TEMP/fixture"
+
+      - name: Check the camera boot inputs
+        run: cargo run --locked --manifest-path "$CARGO_MANIFEST" -- --fixture "$RUNNER_TEMP/fixture" --check-only
 
       - name: Restore the camera emulator
         id: qemu
